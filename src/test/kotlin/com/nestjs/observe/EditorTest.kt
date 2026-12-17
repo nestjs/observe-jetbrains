@@ -375,6 +375,21 @@ class EditorTest : BasePlatformTestCase() {
         assertEquals("Observe: sign in", status())
     }
 
+    fun `test a project that is not trusted says so and asks nothing`() {
+        openController()
+        val nothingAsked = asked.size
+        val observe = ObserveProject.get(project)
+        val usual = observe.isTrusted
+        observe.isTrusted = { false }
+        try {
+            assertEquals("Observe: project not trusted", status())
+            assertEquals(nothingAsked, asked.size)
+        } finally {
+            observe.isTrusted = usual
+        }
+        assertFalse(status() == "Observe: project not trusted")
+    }
+
     fun `test the status bar says when Observe is not answering, and keeps the rest quiet`() {
         openController()
         status = 503

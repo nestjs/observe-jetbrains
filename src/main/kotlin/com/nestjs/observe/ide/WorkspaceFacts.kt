@@ -48,8 +48,8 @@ class WorkspaceFacts(private val project: Project) {
     }
 
     /** Whether a package.json between the file and the project's root depends on Nest. */
-    fun isNest(file: VirtualFile): Boolean {
-        val root = ProjectFileIndex.getInstance(project).getContentRootForFile(file) ?: return false
+    fun isNest(file: VirtualFile, evenExcluded: Boolean = false): Boolean {
+        val root = ProjectFileIndex.getInstance(project).getContentRootForFile(file, !evenExcluded) ?: return false
         var directory = file.parent
         while (directory != null) {
             val depends = nestDirectories.getOrPut(directory) {

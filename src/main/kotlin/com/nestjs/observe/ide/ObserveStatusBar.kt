@@ -43,7 +43,13 @@ class ObserveStatusBar(project: Project) : EditorBasedStatusBarPopup(project, fa
     /** The text and its tooltip, or null where the item does not belong. */
     internal fun describe(file: VirtualFile?): Pair<String, String>? {
         val observe = ObserveProject.get(project)
-        if (file == null || DumbService.isDumb(project) || !Session.get().isKnown || !observe.isApplicationCode(file)) {
+        if (file == null || DumbService.isDumb(project)) {
+            return null
+        }
+        if (observe.isHeldBack(file)) {
+            return "Observe: project not trusted" to "The IDE keeps plugins out of a project's files until you trust the project"
+        }
+        if (!Session.get().isKnown || !observe.isApplicationCode(file)) {
             return null
         }
         return statusOf(observe, file)

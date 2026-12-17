@@ -19,7 +19,10 @@ kotlin {
 
 dependencies {
     intellijPlatform {
-        webstorm("2025.3.6.3")
+        // An installed copy instead of the one Gradle downloads: -PlocalIde=/path/WebStorm.app
+        // Gradle picks the build for the Java it runs on, so an Intel Java gets an Intel IDE on Apple Silicon.
+        val localIde = providers.gradleProperty("localIde").orNull
+        if (localIde != null) local(localIde) else webstorm("2025.3.6.3")
         bundledPlugin("JavaScript")
         pluginVerifier()
         zipSigner()

@@ -4,6 +4,7 @@ import com.intellij.codeInsight.codeVision.CodeVisionHost
 import com.intellij.ide.BrowserUtil
 import com.intellij.lang.javascript.psi.ecma6.TypeScriptClass
 import com.intellij.lang.javascript.psi.stubs.JSClassIndex
+import com.intellij.ide.trustedProjects.TrustedProjects
 import com.intellij.openapi.Disposable
 import com.intellij.openapi.application.ApplicationActivationListener
 import com.intellij.openapi.application.ApplicationManager
@@ -93,6 +94,9 @@ class ObserveProject(private val project: Project, private val scope: CoroutineS
         private set
 
     val selection: Selection? get() = store.selection
+
+    /** Replaced in tests, where the IDE trusts every project. */
+    internal var isTrusted = { TrustedProjects.isProjectTrusted(project) }
 
     init {
         // What asks again: saving, and coming back to a file or to the window.
@@ -187,6 +191,12 @@ class ObserveProject(private val project: Project, private val scope: CoroutineS
             file.extension in TYPESCRIPT &&
             !NOT_APPLICATION_CODE.containsMatchIn(file.path) &&
             facts.isNest(file)
+
+    /** Nest code in a project opened in safe mode: the IDE counts all its files as excluded. */
+    fun isHeldBack(file: VirtualFile): Boolean =
+        file.extension in TYPESCRIPT &&
+            !isTrusted() &&
+            facts.isNest(file, evenExcluded = true)
 
     private fun targets(file: PsiFile): List<Target> {
         val classes = CachedValuesManager.getCachedValue(file) {
