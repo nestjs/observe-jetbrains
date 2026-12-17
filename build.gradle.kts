@@ -1,4 +1,5 @@
 import org.jetbrains.intellij.platform.gradle.TestFrameworkType
+import org.jetbrains.kotlin.gradle.dsl.JvmDefaultMode
 
 plugins {
     id("org.jetbrains.kotlin.jvm") version "2.2.20"
@@ -8,7 +9,13 @@ plugins {
 group = "com.nestjs"
 version = providers.gradleProperty("pluginVersion").get()
 
-kotlin { jvmToolchain(21) }
+kotlin {
+    jvmToolchain(21)
+    compilerOptions {
+        // Without copies of every method an IDE interface has a default for.
+        jvmDefault = JvmDefaultMode.NO_COMPATIBILITY
+    }
+}
 
 dependencies {
     intellijPlatform {

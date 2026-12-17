@@ -2,20 +2,25 @@ package com.nestjs.observe
 
 import com.google.gson.JsonArray
 import com.google.gson.JsonObject
+import com.intellij.codeInsight.codeVision.CodeVisionHost
 import com.intellij.codeInsight.codeVision.CodeVisionState
 import com.intellij.lang.documentation.ide.IdeDocumentationTargetProvider
+import com.intellij.openapi.application.ApplicationManager
 import com.intellij.openapi.application.ReadAction
 import com.intellij.openapi.command.WriteCommandAction
+import com.intellij.openapi.components.service
 import com.intellij.openapi.fileEditor.FileDocumentManager
 import com.intellij.openapi.progress.EmptyProgressIndicator
 import com.intellij.openapi.progress.ProgressManager
 import com.intellij.platform.backend.documentation.impl.computeDocumentationBlocking
 import com.intellij.psi.PsiDocumentManager
 import com.intellij.testFramework.PlatformTestUtil
+import com.intellij.testFramework.TestModeFlags
 import com.intellij.testFramework.fixtures.BasePlatformTestCase
 import com.nestjs.observe.core.beginSignIn
 import com.nestjs.observe.core.finishSignIn
 import com.nestjs.observe.ide.ObserveCodeVision
+import com.nestjs.observe.ide.ObserveListener
 import com.nestjs.observe.ide.ObserveProject
 import com.nestjs.observe.ide.ObserveSettings
 import com.nestjs.observe.ide.Selection
@@ -32,8 +37,6 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 import java.util.concurrent.Callable
 import java.util.concurrent.CopyOnWriteArrayList
-import com.intellij.openapi.application.ApplicationManager
-import com.intellij.openapi.components.service
 
 /** The plugin in an editor, against a stand-in for the Observe API. */
 class EditorTest : BasePlatformTestCase() {
@@ -164,6 +167,23 @@ class EditorTest : BasePlatformTestCase() {
             """{"projectId":"p","applicationId":"a","range":"1d","classes":["OrdersController"],"paths":["/api/orders/:id","/orders/:id"]}""",
             insightsAsked.single().body.toString(),
         )
+    }
+
+    fun `test the IDE itself draws the lines, and takes them away when switched off`() {
+        TestModeFlags.set(CodeVisionHost.isCodeVisionTestKey, true, testRootDisposable)
+        openController()
+        myFixture.doHighlighting()
+        fun drawn() = myFixture.editor.inlayModel.getBlockElementsInRange(0, myFixture.editor.document.textLength).size
+        fun show(enabled: Boolean) {
+            ObserveSettings.get().enabled = enabled
+            ObserveListener.publish(sessionChanged = false)
+        }
+        PlatformTestUtil.waitWithEventsDispatching("not drawn", { drawn() == 2 }, 20)
+        show(false)
+        PlatformTestUtil.waitWithEventsDispatching("still drawn", { drawn() == 0 }, 20)
+        show(true)
+        PlatformTestUtil.waitWithEventsDispatching("not drawn again", { drawn() == 2 }, 20)
+        assertEquals("off and on again asks nothing new", 1, insightsAsked.size)
     }
 
     fun `test asks about names once they are saved, and keeps the numbers while typing`() {
