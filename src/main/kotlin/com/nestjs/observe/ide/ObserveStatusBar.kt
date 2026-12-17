@@ -36,12 +36,17 @@ class ObserveStatusBar(project: Project) : EditorBasedStatusBarPopup(project, fa
     }
 
     override fun getWidgetState(file: VirtualFile?): WidgetState {
-        val observe = ObserveProject.get(project)
-        if (DumbService.isDumb(project) || !Session.get().isKnown || !observe.isApplicationCode(file)) {
-            return WidgetState.HIDDEN
-        }
-        val (text, tooltip) = statusOf(observe, file!!)
+        val (text, tooltip) = describe(file) ?: return WidgetState.HIDDEN
         return WidgetState(tooltip, text, true)
+    }
+
+    /** The text and its tooltip, or null where the item does not belong. */
+    internal fun describe(file: VirtualFile?): Pair<String, String>? {
+        val observe = ObserveProject.get(project)
+        if (file == null || DumbService.isDumb(project) || !Session.get().isKnown || !observe.isApplicationCode(file)) {
+            return null
+        }
+        return statusOf(observe, file)
     }
 
     private fun statusOf(observe: ObserveProject, file: VirtualFile): Pair<String, String> {

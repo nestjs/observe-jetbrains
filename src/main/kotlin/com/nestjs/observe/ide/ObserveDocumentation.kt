@@ -26,6 +26,6 @@ class ObserveDocumentation : DocumentationProvider {
         val usual = LanguageDocumentation.INSTANCE.allForLanguage(element.language)
             .filter { it !is ObserveDocumentation }
             .firstNotNullOfOrNull { it.generateDoc(element, originalElement) }
-        return usual.orEmpty() + "<div class='content'>$numbers</div>"
+        return listOfNotNull(usual, "<div class='content'>$numbers</div>").joinToString("<hr>")
     }
 }

@@ -12,17 +12,22 @@ import com.intellij.openapi.components.service
 import com.intellij.openapi.fileEditor.FileDocumentManager
 import com.intellij.openapi.progress.EmptyProgressIndicator
 import com.intellij.openapi.progress.ProgressManager
+import com.intellij.openapi.util.Disposer
 import com.intellij.platform.backend.documentation.impl.computeDocumentationBlocking
 import com.intellij.psi.PsiDocumentManager
 import com.intellij.testFramework.PlatformTestUtil
 import com.intellij.testFramework.TestModeFlags
 import com.intellij.testFramework.fixtures.BasePlatformTestCase
+import com.intellij.util.ui.UIUtil
 import com.nestjs.observe.core.beginSignIn
 import com.nestjs.observe.core.finishSignIn
 import com.nestjs.observe.ide.ObserveCodeVision
+import com.nestjs.observe.ide.ObserveConfigurable
 import com.nestjs.observe.ide.ObserveListener
 import com.nestjs.observe.ide.ObserveProject
+import com.nestjs.observe.ide.ObserveProjectSettings
 import com.nestjs.observe.ide.ObserveSettings
+import com.nestjs.observe.ide.ObserveStatusBar
 import com.nestjs.observe.ide.Selection
 import com.nestjs.observe.ide.SelectionStore
 import com.nestjs.observe.ide.Session
@@ -37,6 +42,8 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 import java.util.concurrent.Callable
 import java.util.concurrent.CopyOnWriteArrayList
+import javax.swing.JCheckBox
+import javax.swing.JTextField
 
 /** The plugin in an editor, against a stand-in for the Observe API. */
 class EditorTest : BasePlatformTestCase() {
@@ -224,6 +231,7 @@ class EditorTest : BasePlatformTestCase() {
         linesOnceAsked()
         val html = documentation("findOne")!!
         assertTrue(html, html.contains("Finds one order."))
+        assertTrue("the numbers come after it, set apart", html.indexOf("Finds one order.") < html.indexOf("<hr>"))
         assertTrue(html, html.contains("101k requests"))
         assertTrue(html, html.contains("<code>QueryFailedError</code>"))
         assertTrue(html, html.contains("&lt;img src=x&gt;"))
@@ -240,6 +248,59 @@ class EditorTest : BasePlatformTestCase() {
         PlatformTestUtil.waitWithEventsDispatching("still signed in", { Session.get().token == null }, 10)
         assertEmpty(lines())
         assertEquals(1, insightsAsked.size)
+    }
+
+    private fun status(): String? {
+        val bar = ObserveStatusBar(project)
+        Disposer.register(testRootDisposable, bar)
+        return inRead { bar.describe(myFixture.file.virtualFile)?.first }
+    }
+
+    fun `test the status bar says what is shown, or why nothing is`() {
+        openController()
+        linesOnceAsked()
+        assertEquals("Observe · orders-api · 24 h", status())
+        ObserveSettings.get().enabled = false
+        assertEquals("Observe: off", status())
+        ObserveSettings.get().enabled = true
+        project.service<SelectionStore>().selection = null
+        assertEquals("Observe: choose application", status())
+        Session.get().signOut()
+        assertEquals("Observe: sign in", status())
+    }
+
+    fun `test the status bar says when Observe is not answering, and keeps the rest quiet`() {
+        openController()
+        status = 503
+        lines()
+        PlatformTestUtil.waitWithEventsDispatching(
+            "never offline", { status() == "Observe · orders-api · offline" }, 10,
+        )
+        assertNotNull(Session.get().token)
+        lines()
+        Thread.sleep(300)
+        assertEquals("it waits before asking again", 1, insightsAsked.size)
+    }
+
+    fun `test the settings page keeps what is set on it`() {
+        val page = ObserveConfigurable(project)
+        try {
+            val content = page.createComponent()!!
+            page.reset()
+            assertFalse(page.isModified)
+            UIUtil.findComponentOfType(content, JCheckBox::class.java)!!.isSelected = false
+            UIUtil.findComponentsOfType(content, JTextField::class.java).first().text = " gateway "
+            assertTrue(page.isModified)
+            page.apply()
+            assertFalse(ObserveSettings.get().enabled)
+            assertEquals("gateway", ObserveProjectSettings.get(project).routePrefix)
+            assertEquals(apiUrl, ObserveSettings.get().apiUrl)
+            assertNotNull("the same server, so still signed in", Session.get().token)
+        } finally {
+            page.disposeUIResources()
+            ObserveSettings.get().enabled = true
+            ObserveProjectSettings.get(project).routePrefix = ""
+        }
     }
 
     fun `test a token is never offered to another server`() {
