@@ -1,0 +1,36 @@
+import org.jetbrains.intellij.platform.gradle.TestFrameworkType
+
+plugins {
+    id("org.jetbrains.kotlin.jvm") version "2.2.20"
+    id("org.jetbrains.intellij.platform")
+}
+
+group = "com.nestjs"
+version = providers.gradleProperty("pluginVersion").get()
+
+kotlin { jvmToolchain(21) }
+
+dependencies {
+    intellijPlatform {
+        webstorm("2025.3.6.3")
+        bundledPlugin("JavaScript")
+        pluginVerifier()
+        zipSigner()
+        testFramework(TestFrameworkType.Platform)
+    }
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.opentest4j:opentest4j:1.3.0")
+}
+
+intellijPlatform {
+    pluginConfiguration {
+        ideaVersion {
+            sinceBuild = "253"
+            // Open ended: the plugin is checked against newer versions, not held back from them.
+            untilBuild = provider { null }
+        }
+    }
+    pluginVerification {
+        ides { current() }
+    }
+}

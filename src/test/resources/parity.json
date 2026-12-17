@@ -1,0 +1,9549 @@
+{
+ "sources": [
+  {
+   "text": "@Injectable()\nexport class OrdersService {\n  constructor(private readonly repo: Repo) {}\n  static create() {}\n  get total() { return 1; }\n  set total(v) {}\n  arrow = async () => {};\n  abstract later(): void;\n  find(id: string): void;\n  find(id: number): void;\n  async find(id: any) {}\n  private price() {}\n  *stream() {}\n  ['computed']() {}\n  'quoted'() {}\n  12() {}\n  #hidden() {}\n}",
+   "classes": [
+    {
+     "name": "OrdersService",
+     "controller": null,
+     "hasPrivateNames": true,
+     "methods": [
+      {
+       "name": "find",
+       "start": 262,
+       "nameStart": 268,
+       "nameEnd": 272,
+       "routes": []
+      },
+      {
+       "name": "price",
+       "start": 287,
+       "nameStart": 295,
+       "nameEnd": 300,
+       "routes": []
+      },
+      {
+       "name": "stream",
+       "start": 308,
+       "nameStart": 309,
+       "nameEnd": 315,
+       "routes": []
+      },
+      {
+       "name": "quoted",
+       "start": 343,
+       "nameStart": 343,
+       "nameEnd": 351,
+       "routes": []
+      }
+     ]
+    }
+   ],
+   "requests": [
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersService"
+      ],
+      "paths": []
+     }
+    ]
+   ]
+  },
+  {
+   "text": "@Entity() class Order { total() { return 1; } }\n@Module({}) class AppModule { configure() {} }\n@Schema() class Cat { meow() {} }\nclass CreateOrderDto { id: string; }\nexport default class { run() {} }\nabstract class Base { abstract a(): void; b() {} }\nclass Accessors { accessor x = 1; get y() { return 1; } }",
+   "classes": [
+    {
+     "name": "Base",
+     "controller": null,
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "b",
+       "start": 242,
+       "nameStart": 242,
+       "nameEnd": 243,
+       "routes": []
+      }
+     ]
+    }
+   ],
+   "requests": [
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Base"
+      ],
+      "paths": []
+     }
+    ]
+   ]
+  },
+  {
+   "text": "const BASE = 'orders'; let notConst = 'x'; const typed = 'typed' as const; const tick = `tick`;\n@Controller(BASE)\nexport class OrdersController {\n  /** Doc of it. */\n  @Get()\n  list() {}\n  // a line comment\n  @UseGuards(Guard)\n  @Version(\"2\")\n  @Get(\"export\")\n  public async exported(@Param('id') id: string) {}\n  @Get(\":id\") one() {}\n  @Post([\"/:id/refund\", \"refunds/:id/\"]) refund() {}\n  @All(\"any\") any() {}\n  @Sse('events') events() {}\n  @Get(notConst) unreadable() {}\n  @Get(typed) typed() {}\n  @Get(tick) tick() {}\n  @Get(`a${1}`) template() {}\n  @Get(`plain`) plain() {}\n  @Put('it\\'s') escaped() {}\n  @nest.Delete('ns') namespaced() {}\n  @Get('a') @Post('b') both() {}\n  @Version(['1', VERSION_NEUTRAL]) @Head('v') versions() {}\n  @Version(V1) @Patch('w') otherFile() {}\n  helper() {}\n}",
+   "classes": [
+    {
+     "name": "OrdersController",
+     "controller": {
+      "paths": [
+       "orders"
+      ],
+      "versions": "nothing"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "list",
+       "start": 168,
+       "nameStart": 177,
+       "nameEnd": 181,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          ""
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "exported",
+       "start": 209,
+       "nameStart": 275,
+       "nameEnd": 283,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "export"
+         ],
+         "versions": [
+          "2"
+         ]
+        }
+       ]
+      },
+      {
+       "name": "one",
+       "start": 314,
+       "nameStart": 326,
+       "nameEnd": 329,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          ":id"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "refund",
+       "start": 337,
+       "nameStart": 376,
+       "nameEnd": 382,
+       "routes": [
+        {
+         "httpMethod": "POST",
+         "paths": [
+          "/:id/refund",
+          "refunds/:id/"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "any",
+       "start": 390,
+       "nameStart": 402,
+       "nameEnd": 405,
+       "routes": [
+        {
+         "httpMethod": "ALL",
+         "paths": [
+          "any"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "events",
+       "start": 413,
+       "nameStart": 428,
+       "nameEnd": 434,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "events"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "unreadable",
+       "start": 442,
+       "nameStart": 457,
+       "nameEnd": 467,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": null,
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "typed",
+       "start": 475,
+       "nameStart": 487,
+       "nameEnd": 492,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "typed"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "tick",
+       "start": 500,
+       "nameStart": 511,
+       "nameEnd": 515,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "tick"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "template",
+       "start": 523,
+       "nameStart": 537,
+       "nameEnd": 545,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": null,
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "plain",
+       "start": 553,
+       "nameStart": 567,
+       "nameEnd": 572,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "plain"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "escaped",
+       "start": 580,
+       "nameStart": 594,
+       "nameEnd": 601,
+       "routes": [
+        {
+         "httpMethod": "PUT",
+         "paths": [
+          "it's"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "namespaced",
+       "start": 609,
+       "nameStart": 628,
+       "nameEnd": 638,
+       "routes": [
+        {
+         "httpMethod": "DELETE",
+         "paths": [
+          "ns"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "both",
+       "start": 646,
+       "nameStart": 667,
+       "nameEnd": 671,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "a"
+         ],
+         "versions": "nothing"
+        },
+        {
+         "httpMethod": "POST",
+         "paths": [
+          "b"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "versions",
+       "start": 679,
+       "nameStart": 723,
+       "nameEnd": 731,
+       "routes": [
+        {
+         "httpMethod": "HEAD",
+         "paths": [
+          "v"
+         ],
+         "versions": [
+          "1",
+          {
+           "neutral": true
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "otherFile",
+       "start": 739,
+       "nameStart": 764,
+       "nameEnd": 773,
+       "routes": [
+        {
+         "httpMethod": "PATCH",
+         "paths": [
+          "w"
+         ],
+         "versions": "unreadable"
+        }
+       ]
+      },
+      {
+       "name": "helper",
+       "start": 781,
+       "nameStart": 781,
+       "nameEnd": 787,
+       "routes": []
+      }
+     ]
+    }
+   ],
+   "requests": [
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/api/orders",
+       "/api/orders/:id",
+       "/api/orders/:id/refund",
+       "/api/orders/a",
+       "/api/orders/any",
+       "/api/orders/b",
+       "/api/orders/events",
+       "/api/orders/export",
+       "/api/orders/it's",
+       "/api/orders/ns",
+       "/api/orders/plain",
+       "/api/orders/refunds/:id",
+       "/api/orders/tick",
+       "/api/orders/typed",
+       "/api/orders/v",
+       "/api/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/api/orders",
+       "/api/orders/:id",
+       "/api/orders/:id/refund",
+       "/api/orders/a",
+       "/api/orders/any",
+       "/api/orders/b",
+       "/api/orders/events",
+       "/api/orders/export",
+       "/api/orders/it's",
+       "/api/orders/ns",
+       "/api/orders/plain",
+       "/api/orders/refunds/:id",
+       "/api/orders/tick",
+       "/api/orders/typed",
+       "/api/orders/v",
+       "/api/orders/w",
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/api/orders",
+       "/api/orders/:id",
+       "/api/orders/:id/refund",
+       "/api/orders/a",
+       "/api/orders/any",
+       "/api/orders/b",
+       "/api/orders/events",
+       "/api/orders/export",
+       "/api/orders/it's",
+       "/api/orders/ns",
+       "/api/orders/plain",
+       "/api/orders/refunds/:id",
+       "/api/orders/tick",
+       "/api/orders/typed",
+       "/api/orders/v",
+       "/api/orders/w",
+       "/api/v1/orders",
+       "/api/v1/orders/:id",
+       "/api/v1/orders/:id/refund",
+       "/api/v1/orders/a",
+       "/api/v1/orders/any",
+       "/api/v1/orders/b",
+       "/api/v1/orders/events",
+       "/api/v1/orders/it's",
+       "/api/v1/orders/ns",
+       "/api/v1/orders/plain",
+       "/api/v1/orders/refunds/:id",
+       "/api/v1/orders/tick",
+       "/api/v1/orders/typed",
+       "/api/v1/orders/v",
+       "/api/v1/orders/w",
+       "/api/v2/orders",
+       "/api/v2/orders/:id",
+       "/api/v2/orders/:id/refund",
+       "/api/v2/orders/a",
+       "/api/v2/orders/any",
+       "/api/v2/orders/b",
+       "/api/v2/orders/events",
+       "/api/v2/orders/export",
+       "/api/v2/orders/it's",
+       "/api/v2/orders/ns",
+       "/api/v2/orders/plain",
+       "/api/v2/orders/refunds/:id",
+       "/api/v2/orders/tick",
+       "/api/v2/orders/typed",
+       "/api/v2/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders",
+       "/v1/orders/:id",
+       "/v1/orders/:id/refund",
+       "/v1/orders/a",
+       "/v1/orders/any",
+       "/v1/orders/b",
+       "/v1/orders/events",
+       "/v1/orders/it's",
+       "/v1/orders/ns",
+       "/v1/orders/plain",
+       "/v1/orders/refunds/:id",
+       "/v1/orders/tick",
+       "/v1/orders/typed",
+       "/v1/orders/v",
+       "/v1/orders/w",
+       "/v2/orders",
+       "/v2/orders/:id",
+       "/v2/orders/:id/refund",
+       "/v2/orders/a",
+       "/v2/orders/any",
+       "/v2/orders/b",
+       "/v2/orders/events",
+       "/v2/orders/export",
+       "/v2/orders/it's",
+       "/v2/orders/ns",
+       "/v2/orders/plain",
+       "/v2/orders/refunds/:id",
+       "/v2/orders/tick",
+       "/v2/orders/typed",
+       "/v2/orders/w"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/api/orders",
+       "/api/orders/:id",
+       "/api/orders/:id/refund",
+       "/api/orders/a",
+       "/api/orders/any",
+       "/api/orders/b",
+       "/api/orders/events",
+       "/api/orders/export",
+       "/api/orders/it's",
+       "/api/orders/ns",
+       "/api/orders/plain",
+       "/api/orders/refunds/:id",
+       "/api/orders/tick",
+       "/api/orders/typed",
+       "/api/orders/v",
+       "/api/orders/w",
+       "/api/v1/orders",
+       "/api/v1/orders/:id",
+       "/api/v1/orders/:id/refund",
+       "/api/v1/orders/a",
+       "/api/v1/orders/any",
+       "/api/v1/orders/b",
+       "/api/v1/orders/events",
+       "/api/v1/orders/it's",
+       "/api/v1/orders/ns",
+       "/api/v1/orders/plain",
+       "/api/v1/orders/refunds/:id",
+       "/api/v1/orders/tick",
+       "/api/v1/orders/typed",
+       "/api/v1/orders/v",
+       "/api/v1/orders/w",
+       "/api/v2/orders",
+       "/api/v2/orders/:id",
+       "/api/v2/orders/:id/refund",
+       "/api/v2/orders/a",
+       "/api/v2/orders/any",
+       "/api/v2/orders/b",
+       "/api/v2/orders/events",
+       "/api/v2/orders/export",
+       "/api/v2/orders/it's",
+       "/api/v2/orders/ns",
+       "/api/v2/orders/plain",
+       "/api/v2/orders/refunds/:id",
+       "/api/v2/orders/tick",
+       "/api/v2/orders/typed",
+       "/api/v2/orders/w",
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/gateway/v1/orders",
+       "/gateway/v1/orders/:id",
+       "/gateway/v1/orders/:id/refund",
+       "/gateway/v1/orders/a",
+       "/gateway/v1/orders/any",
+       "/gateway/v1/orders/b",
+       "/gateway/v1/orders/events",
+       "/gateway/v1/orders/it's",
+       "/gateway/v1/orders/ns",
+       "/gateway/v1/orders/plain",
+       "/gateway/v1/orders/refunds/:id",
+       "/gateway/v1/orders/tick",
+       "/gateway/v1/orders/typed",
+       "/gateway/v1/orders/v",
+       "/gateway/v1/orders/w",
+       "/gateway/v2/orders",
+       "/gateway/v2/orders/:id",
+       "/gateway/v2/orders/:id/refund",
+       "/gateway/v2/orders/a",
+       "/gateway/v2/orders/any",
+       "/gateway/v2/orders/b",
+       "/gateway/v2/orders/events",
+       "/gateway/v2/orders/export",
+       "/gateway/v2/orders/it's",
+       "/gateway/v2/orders/ns",
+       "/gateway/v2/orders/plain",
+       "/gateway/v2/orders/refunds/:id",
+       "/gateway/v2/orders/tick",
+       "/gateway/v2/orders/typed",
+       "/gateway/v2/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders",
+       "/v1/orders/:id",
+       "/v1/orders/:id/refund",
+       "/v1/orders/a",
+       "/v1/orders/any",
+       "/v1/orders/b",
+       "/v1/orders/events",
+       "/v1/orders/it's",
+       "/v1/orders/ns",
+       "/v1/orders/plain",
+       "/v1/orders/refunds/:id",
+       "/v1/orders/tick",
+       "/v1/orders/typed",
+       "/v1/orders/v",
+       "/v1/orders/w",
+       "/v2/orders",
+       "/v2/orders/:id",
+       "/v2/orders/:id/refund",
+       "/v2/orders/a",
+       "/v2/orders/any",
+       "/v2/orders/b",
+       "/v2/orders/events",
+       "/v2/orders/export",
+       "/v2/orders/it's",
+       "/v2/orders/ns",
+       "/v2/orders/plain",
+       "/v2/orders/refunds/:id",
+       "/v2/orders/tick",
+       "/v2/orders/typed",
+       "/v2/orders/w"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/gateway/v1/orders/v",
+       "/gateway/v2/orders/export",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders/v",
+       "/v2/orders/export"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/gateway/v1/orders/v",
+       "/gateway/v2/orders/export",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders/v",
+       "/v2/orders/export"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/1/orders/v",
+       "/2/orders/export",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/1/orders/v",
+       "/2/orders/export",
+       "/gateway/1/orders/v",
+       "/gateway/2/orders/export",
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/version-1/orders/v",
+       "/version-2/orders/export",
+       "/version-3/orders",
+       "/version-3/orders/:id",
+       "/version-3/orders/:id/refund",
+       "/version-3/orders/a",
+       "/version-3/orders/any",
+       "/version-3/orders/b",
+       "/version-3/orders/events",
+       "/version-3/orders/it's",
+       "/version-3/orders/ns",
+       "/version-3/orders/plain",
+       "/version-3/orders/refunds/:id",
+       "/version-3/orders/tick",
+       "/version-3/orders/typed",
+       "/version-3/orders/w"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/gateway/version-1/orders/v",
+       "/gateway/version-2/orders/export",
+       "/gateway/version-3/orders",
+       "/gateway/version-3/orders/:id",
+       "/gateway/version-3/orders/:id/refund",
+       "/gateway/version-3/orders/a",
+       "/gateway/version-3/orders/any",
+       "/gateway/version-3/orders/b",
+       "/gateway/version-3/orders/events",
+       "/gateway/version-3/orders/it's",
+       "/gateway/version-3/orders/ns",
+       "/gateway/version-3/orders/plain",
+       "/gateway/version-3/orders/refunds/:id",
+       "/gateway/version-3/orders/tick",
+       "/gateway/version-3/orders/typed",
+       "/gateway/version-3/orders/w",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/version-1/orders/v",
+       "/version-2/orders/export",
+       "/version-3/orders",
+       "/version-3/orders/:id",
+       "/version-3/orders/:id/refund",
+       "/version-3/orders/a",
+       "/version-3/orders/any",
+       "/version-3/orders/b",
+       "/version-3/orders/events",
+       "/version-3/orders/it's",
+       "/version-3/orders/ns",
+       "/version-3/orders/plain",
+       "/version-3/orders/refunds/:id",
+       "/version-3/orders/tick",
+       "/version-3/orders/typed",
+       "/version-3/orders/w"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders/v",
+       "/v2/orders/export"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/gateway/v1/orders/v",
+       "/gateway/v2/orders/export",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders/v",
+       "/v2/orders/export"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders",
+       "/v1/orders/:id",
+       "/v1/orders/:id/refund",
+       "/v1/orders/a",
+       "/v1/orders/any",
+       "/v1/orders/b",
+       "/v1/orders/events",
+       "/v1/orders/export",
+       "/v1/orders/it's",
+       "/v1/orders/ns",
+       "/v1/orders/plain",
+       "/v1/orders/refunds/:id",
+       "/v1/orders/tick",
+       "/v1/orders/typed",
+       "/v1/orders/v",
+       "/v1/orders/w",
+       "/v1/v1/orders/v",
+       "/v1/v2/orders/export",
+       "/v2/orders/export"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "OrdersController"
+      ],
+      "paths": [
+       "/gateway/orders",
+       "/gateway/orders/:id",
+       "/gateway/orders/:id/refund",
+       "/gateway/orders/a",
+       "/gateway/orders/any",
+       "/gateway/orders/b",
+       "/gateway/orders/events",
+       "/gateway/orders/export",
+       "/gateway/orders/it's",
+       "/gateway/orders/ns",
+       "/gateway/orders/plain",
+       "/gateway/orders/refunds/:id",
+       "/gateway/orders/tick",
+       "/gateway/orders/typed",
+       "/gateway/orders/v",
+       "/gateway/orders/w",
+       "/gateway/v1/orders/v",
+       "/gateway/v2/orders/export",
+       "/orders",
+       "/orders/:id",
+       "/orders/:id/refund",
+       "/orders/a",
+       "/orders/any",
+       "/orders/b",
+       "/orders/events",
+       "/orders/export",
+       "/orders/it's",
+       "/orders/ns",
+       "/orders/plain",
+       "/orders/refunds/:id",
+       "/orders/tick",
+       "/orders/typed",
+       "/orders/v",
+       "/orders/w",
+       "/v1/orders",
+       "/v1/orders/:id",
+       "/v1/orders/:id/refund",
+       "/v1/orders/a",
+       "/v1/orders/any",
+       "/v1/orders/b",
+       "/v1/orders/events",
+       "/v1/orders/export",
+       "/v1/orders/it's",
+       "/v1/orders/ns",
+       "/v1/orders/plain",
+       "/v1/orders/refunds/:id",
+       "/v1/orders/tick",
+       "/v1/orders/typed",
+       "/v1/orders/v",
+       "/v1/orders/w",
+       "/v1/v1/orders/v",
+       "/v1/v2/orders/export",
+       "/v2/orders/export"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "text": "@Controller({ path: [\"carts\", \"baskets\"], version: [\"1\", VERSION_NEUTRAL] })\nclass CartsController { @Get(\"items\") items() {} }\n@Controller() class RootController { @Get() root() {} }\n@Controller({ ...shared }) class SpreadController { @Get('x') x() {} }\n@Controller({ path }) class ShorthandController { @Get('x') x() {} }\n@Controller({ host: 'a.example' }) class HostController { @Get('x') x() {} }\n@Controller(Paths.Orders) class ImportedController { @Get('x') x() {} }\n@Controller({ path: 'q', version: V }) class VersionElsewhere { @Get('x') x() {} }\n@Controller class Bare { @Get x() {} @Post() y() {} }",
+   "classes": [
+    {
+     "name": "CartsController",
+     "controller": {
+      "paths": [
+       "carts",
+       "baskets"
+      ],
+      "versions": [
+       "1",
+       {
+        "neutral": true
+       }
+      ]
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "items",
+       "start": 101,
+       "nameStart": 115,
+       "nameEnd": 120,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "items"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "RootController",
+     "controller": {
+      "paths": [
+       ""
+      ],
+      "versions": "nothing"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "root",
+       "start": 165,
+       "nameStart": 172,
+       "nameEnd": 176,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          ""
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "SpreadController",
+     "controller": {
+      "paths": null,
+      "versions": "unreadable"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "x",
+       "start": 236,
+       "nameStart": 246,
+       "nameEnd": 247,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "x"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "ShorthandController",
+     "controller": {
+      "paths": null,
+      "versions": "unreadable"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "x",
+       "start": 305,
+       "nameStart": 315,
+       "nameEnd": 316,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "x"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "HostController",
+     "controller": {
+      "paths": [
+       ""
+      ],
+      "versions": "nothing"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "x",
+       "start": 382,
+       "nameStart": 392,
+       "nameEnd": 393,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "x"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "ImportedController",
+     "controller": {
+      "paths": null,
+      "versions": "nothing"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "x",
+       "start": 454,
+       "nameStart": 464,
+       "nameEnd": 465,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "x"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "VersionElsewhere",
+     "controller": {
+      "paths": [
+       "q"
+      ],
+      "versions": "unreadable"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "x",
+       "start": 537,
+       "nameStart": 547,
+       "nameEnd": 548,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          "x"
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Bare",
+     "controller": {
+      "paths": [
+       ""
+      ],
+      "versions": "nothing"
+     },
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "x",
+       "start": 581,
+       "nameStart": 586,
+       "nameEnd": 587,
+       "routes": [
+        {
+         "httpMethod": "GET",
+         "paths": [
+          ""
+         ],
+         "versions": "nothing"
+        }
+       ]
+      },
+      {
+       "name": "y",
+       "start": 593,
+       "nameStart": 601,
+       "nameEnd": 602,
+       "routes": [
+        {
+         "httpMethod": "POST",
+         "paths": [
+          ""
+         ],
+         "versions": "nothing"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "requests": [
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/x",
+       "/q/x",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/api",
+       "/api/baskets/items",
+       "/api/carts/items",
+       "/api/q/x",
+       "/api/x",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/api",
+       "/api/baskets/items",
+       "/api/carts/items",
+       "/api/q/x",
+       "/api/x",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/x",
+       "/q/x",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/api",
+       "/api/baskets/items",
+       "/api/carts/items",
+       "/api/q/x",
+       "/api/v1",
+       "/api/v1/baskets/items",
+       "/api/v1/carts/items",
+       "/api/v1/q/x",
+       "/api/v1/x",
+       "/api/v2",
+       "/api/v2/q/x",
+       "/api/v2/x",
+       "/api/x",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/v1",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/v1/q/x",
+       "/v1/x",
+       "/v2",
+       "/v2/q/x",
+       "/v2/x",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/api",
+       "/api/baskets/items",
+       "/api/carts/items",
+       "/api/q/x",
+       "/api/v1",
+       "/api/v1/baskets/items",
+       "/api/v1/carts/items",
+       "/api/v1/q/x",
+       "/api/v1/x",
+       "/api/v2",
+       "/api/v2/q/x",
+       "/api/v2/x",
+       "/api/x",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/v1",
+       "/gateway/v1/baskets/items",
+       "/gateway/v1/carts/items",
+       "/gateway/v1/q/x",
+       "/gateway/v1/x",
+       "/gateway/v2",
+       "/gateway/v2/q/x",
+       "/gateway/v2/x",
+       "/gateway/x",
+       "/q/x",
+       "/v1",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/v1/q/x",
+       "/v1/x",
+       "/v2",
+       "/v2/q/x",
+       "/v2/x",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/v1/baskets/items",
+       "/gateway/v1/carts/items",
+       "/gateway/x",
+       "/q/x",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/v1/baskets/items",
+       "/gateway/v1/carts/items",
+       "/gateway/x",
+       "/q/x",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/x",
+       "/q/x",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/1/baskets/items",
+       "/1/carts/items",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/1/baskets/items",
+       "/1/carts/items",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/1/baskets/items",
+       "/gateway/1/carts/items",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/x",
+       "/q/x",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/version-1/baskets/items",
+       "/version-1/carts/items",
+       "/version-3",
+       "/version-3/q/x",
+       "/version-3/x",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/version-1/baskets/items",
+       "/gateway/version-1/carts/items",
+       "/gateway/version-3",
+       "/gateway/version-3/q/x",
+       "/gateway/version-3/x",
+       "/gateway/x",
+       "/q/x",
+       "/version-1/baskets/items",
+       "/version-1/carts/items",
+       "/version-3",
+       "/version-3/q/x",
+       "/version-3/x",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/v1/baskets/items",
+       "/gateway/v1/carts/items",
+       "/gateway/x",
+       "/q/x",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/x"
+      ]
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/q/x",
+       "/v1",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/v1/q/x",
+       "/v1/v1/baskets/items",
+       "/v1/v1/carts/items",
+       "/v1/x",
+       "/x"
+      ]
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Bare",
+       "CartsController",
+       "HostController",
+       "ImportedController",
+       "RootController",
+       "ShorthandController",
+       "SpreadController",
+       "VersionElsewhere"
+      ],
+      "paths": [
+       "/",
+       "/baskets/items",
+       "/carts/items",
+       "/gateway",
+       "/gateway/baskets/items",
+       "/gateway/carts/items",
+       "/gateway/q/x",
+       "/gateway/v1/baskets/items",
+       "/gateway/v1/carts/items",
+       "/gateway/x",
+       "/q/x",
+       "/v1",
+       "/v1/baskets/items",
+       "/v1/carts/items",
+       "/v1/q/x",
+       "/v1/v1/baskets/items",
+       "/v1/v1/carts/items",
+       "/v1/x",
+       "/x"
+      ]
+     }
+    ]
+   ]
+  },
+  {
+   "text": "function Mixin(Base: any) {\n  class Mixed extends Base { run() { class Inner { deep() {} } } }\n  return Mixed;\n}\nnamespace Shop { export class Till { open() {} } }\nconst Expression = class Named { not() {} };\nclass WithPrivate { #secret = 1; read() { return this.#secret; } }",
+   "classes": [
+    {
+     "name": "Mixed",
+     "controller": null,
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "run",
+       "start": 57,
+       "nameStart": 57,
+       "nameEnd": 60,
+       "routes": []
+      }
+     ]
+    },
+    {
+     "name": "Inner",
+     "controller": null,
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "deep",
+       "start": 79,
+       "nameStart": 79,
+       "nameEnd": 83,
+       "routes": []
+      }
+     ]
+    },
+    {
+     "name": "Till",
+     "controller": null,
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "open",
+       "start": 150,
+       "nameStart": 150,
+       "nameEnd": 154,
+       "routes": []
+      }
+     ]
+    },
+    {
+     "name": "WithPrivate",
+     "controller": null,
+     "hasPrivateNames": true,
+     "methods": [
+      {
+       "name": "read",
+       "start": 242,
+       "nameStart": 242,
+       "nameEnd": 246,
+       "routes": []
+      }
+     ]
+    }
+   ],
+   "requests": [
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Inner",
+       "Mixed",
+       "Till",
+       "WithPrivate"
+      ],
+      "paths": []
+     }
+    ]
+   ]
+  },
+  {
+   "text": "class Signatures { a(): void; b?(): void; c() { return { d() {} }; } async *e<T>() {} override f() {} }\ndeclare class Ambient { g(): void; }\ninterface Shape { h(): void }",
+   "classes": [
+    {
+     "name": "Signatures",
+     "controller": null,
+     "hasPrivateNames": false,
+     "methods": [
+      {
+       "name": "c",
+       "start": 42,
+       "nameStart": 42,
+       "nameEnd": 43,
+       "routes": []
+      },
+      {
+       "name": "e",
+       "start": 69,
+       "nameStart": 76,
+       "nameEnd": 77,
+       "routes": []
+      },
+      {
+       "name": "f",
+       "start": 86,
+       "nameStart": 95,
+       "nameEnd": 96,
+       "routes": []
+      }
+     ]
+    }
+   ],
+   "requests": [
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ],
+    [
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     },
+     {
+      "projectId": "p",
+      "applicationId": "a",
+      "range": "1d",
+      "classes": [
+       "Signatures"
+      ],
+      "paths": []
+     }
+    ]
+   ]
+  }
+ ],
+ "setups": [
+  {
+   "text": "",
+   "setup": {
+    "globalPrefix": null,
+    "versioning": null
+   }
+  },
+  {
+   "text": "app.setGlobalPrefix('api');",
+   "setup": {
+    "globalPrefix": "api",
+    "versioning": null
+   }
+  },
+  {
+   "text": "app.setGlobalPrefix('/api/'); app.enableVersioning({ type: VersioningType.URI, defaultVersion: ['1', '2'] });",
+   "setup": {
+    "globalPrefix": "/api/",
+    "versioning": {
+     "prefix": "v",
+     "defaultVersions": [
+      "1",
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "text": "const P = 'gateway'; async function b() { app.setGlobalPrefix(P, { exclude: ['health'] }); app.enableVersioning(); }",
+   "setup": {
+    "globalPrefix": "gateway",
+    "versioning": {
+     "prefix": "v",
+     "defaultVersions": []
+    }
+   }
+  },
+  {
+   "text": "app.setGlobalPrefix(process.env.PREFIX); app.enableVersioning({ type: VersioningType.HEADER, header: 'v' });",
+   "setup": {
+    "globalPrefix": null,
+    "versioning": null
+   }
+  },
+  {
+   "text": "app.enableVersioning({ type: VersioningType.URI, prefix: false, defaultVersion: VERSION_NEUTRAL });",
+   "setup": {
+    "globalPrefix": null,
+    "versioning": {
+     "prefix": "",
+     "defaultVersions": [
+      {
+       "neutral": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "text": "app.enableVersioning({ prefix: 'version-', defaultVersion: '3' });",
+   "setup": {
+    "globalPrefix": null,
+    "versioning": {
+     "prefix": "version-",
+     "defaultVersions": [
+      "3"
+     ]
+    }
+   }
+  },
+  {
+   "text": "app.enableVersioning(options);",
+   "setup": {
+    "globalPrefix": null,
+    "versioning": {
+     "prefix": "v",
+     "defaultVersions": []
+    }
+   }
+  },
+  {
+   "text": "app.setGlobalPrefix('v1').enableVersioning({ type: VersioningType.URI, defaultVersion: x });",
+   "setup": {
+    "globalPrefix": "v1",
+    "versioning": {
+     "prefix": "v",
+     "defaultVersions": []
+    }
+   }
+  }
+ ],
+ "numbers": [
+  {
+   "value": 0,
+   "count": "0",
+   "duration": "under 0.1 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 0.01,
+   "count": "0",
+   "duration": "under 0.1 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 0.04,
+   "count": "0",
+   "duration": "under 0.1 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 0.05,
+   "count": "0.1",
+   "duration": "0.1 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 0.25,
+   "count": "0.3",
+   "duration": "0.3 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 0.42,
+   "count": "0.4",
+   "duration": "0.4 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 1,
+   "count": "1",
+   "duration": "1 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 1.25,
+   "count": "1.3",
+   "duration": "1.3 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 7,
+   "count": "7",
+   "duration": "7 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 9.94,
+   "count": "9.9",
+   "duration": "9.9 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 9.95,
+   "count": "9.9",
+   "duration": "10 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 9.97,
+   "count": "10",
+   "duration": "10 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 10,
+   "count": "10",
+   "duration": "10 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 10.5,
+   "count": "11",
+   "duration": "11 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 99.94,
+   "count": "100",
+   "duration": "100 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 99.95,
+   "count": "100",
+   "duration": "100 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 180.2,
+   "count": "180",
+   "duration": "180 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 310.4,
+   "count": "310",
+   "duration": "310 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 998,
+   "count": "998",
+   "duration": "998 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 999,
+   "count": "999",
+   "duration": "999 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 999.4,
+   "count": "999",
+   "duration": "999 ms",
+   "ago": "just now"
+  },
+  {
+   "value": 999.5,
+   "count": "1k",
+   "duration": "1 s",
+   "ago": "just now"
+  },
+  {
+   "value": 999.6,
+   "count": "1k",
+   "duration": "1 s",
+   "ago": "just now"
+  },
+  {
+   "value": 999.7,
+   "count": "1k",
+   "duration": "1 s",
+   "ago": "just now"
+  },
+  {
+   "value": 1000,
+   "count": "1k",
+   "duration": "1 s",
+   "ago": "just now"
+  },
+  {
+   "value": 1045,
+   "count": "1k",
+   "duration": "1 s",
+   "ago": "just now"
+  },
+  {
+   "value": 1900,
+   "count": "1.9k",
+   "duration": "1.9 s",
+   "ago": "just now"
+  },
+  {
+   "value": 4200,
+   "count": "4.2k",
+   "duration": "4.2 s",
+   "ago": "just now"
+  },
+  {
+   "value": 9949,
+   "count": "9.9k",
+   "duration": "9.9 s",
+   "ago": "just now"
+  },
+  {
+   "value": 9950,
+   "count": "9.9k",
+   "duration": "10 s",
+   "ago": "just now"
+  },
+  {
+   "value": 12400,
+   "count": "12.4k",
+   "duration": "12 s",
+   "ago": "just now"
+  },
+  {
+   "value": 59949,
+   "count": "59.9k",
+   "duration": "60 s",
+   "ago": "1 min ago"
+  },
+  {
+   "value": 59950,
+   "count": "60k",
+   "duration": "1 min",
+   "ago": "1 min ago"
+  },
+  {
+   "value": 90000,
+   "count": "90k",
+   "duration": "1.5 min",
+   "ago": "2 min ago"
+  },
+  {
+   "value": 101000,
+   "count": "101k",
+   "duration": "1.7 min",
+   "ago": "2 min ago"
+  },
+  {
+   "value": 999499,
+   "count": "999k",
+   "duration": "16.7 min",
+   "ago": "17 min ago"
+  },
+  {
+   "value": 999500,
+   "count": "1M",
+   "duration": "16.7 min",
+   "ago": "17 min ago"
+  },
+  {
+   "value": 999900,
+   "count": "1M",
+   "duration": "16.7 min",
+   "ago": "17 min ago"
+  },
+  {
+   "value": 1300000,
+   "count": "1.3M",
+   "duration": "21.7 min",
+   "ago": "22 min ago"
+  },
+  {
+   "value": 999500000,
+   "count": "1B",
+   "duration": "16658 min",
+   "ago": "12 days ago"
+  },
+  {
+   "value": 2450000000,
+   "count": "2.5B",
+   "duration": "40833 min",
+   "ago": "28 days ago"
+  },
+  {
+   "value": 3600000,
+   "count": "3.6M",
+   "duration": "60 min",
+   "ago": "1 h ago"
+  },
+  {
+   "value": 200000000,
+   "count": "200M",
+   "duration": "3333 min",
+   "ago": "2 days ago"
+  }
+ ],
+ "texts": [
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [],
+    "routes": [
+     {
+      "method": "GET",
+      "path": "/orders",
+      "requests": 100800,
+      "p50Ms": 41,
+      "p95Ms": 180,
+      "clientErrors": 1,
+      "serverErrors": 3
+     }
+    ]
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "list",
+     "lens": "101k requests in 1 h · p95 180 ms · 3 server errors in 1 h",
+     "page": "requests/details?id=%2Forders&method=GET",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders&method=GET"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k requests · p50 41 ms · p95 180 ms"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "3 server errors · 1 client error"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders&method=GET"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k requests · p50 41 ms · p95 180 ms"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "3 server errors · 1 client error · p95 was 121 ms in the 1 h before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [],
+    "routes": [
+     {
+      "method": "GET",
+      "path": "/orders",
+      "requests": 100800,
+      "p50Ms": 41,
+      "p95Ms": 180,
+      "clientErrors": 1,
+      "serverErrors": 3
+     }
+    ]
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "list",
+     "lens": "4.2k requests/h · p95 180 ms · 3 server errors in 24 h",
+     "page": "requests/details?id=%2Forders&method=GET",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders&method=GET"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k requests · p50 41 ms · p95 180 ms"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "3 server errors · 1 client error"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders&method=GET"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k requests · p50 41 ms · p95 180 ms"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "3 server errors · 1 client error · p95 was 121 ms in the 24 h before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [],
+    "routes": [
+     {
+      "method": "GET",
+      "path": "/orders",
+      "requests": 100800,
+      "p50Ms": 41,
+      "p95Ms": 180,
+      "clientErrors": 1,
+      "serverErrors": 3
+     }
+    ]
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "list",
+     "lens": "4.2k requests/h · p95 180 ms · 3 server errors in 7 days",
+     "page": "requests/details?id=%2Forders&method=GET",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders&method=GET"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k requests · p50 41 ms · p95 180 ms"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "3 server errors · 1 client error"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders&method=GET"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k requests · p50 41 ms · p95 180 ms"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "3 server errors · 1 client error · p95 was 121 ms in the 7 days before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [],
+    "routes": [
+     {
+      "method": "GET",
+      "path": "/orders",
+      "requests": 100800,
+      "p50Ms": 41,
+      "p95Ms": 180,
+      "clientErrors": 0,
+      "serverErrors": 0
+     },
+     {
+      "method": "GET",
+      "path": "/o",
+      "requests": 200000,
+      "p50Ms": null,
+      "p95Ms": 1800,
+      "clientErrors": 0,
+      "serverErrors": 0
+     }
+    ]
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "list",
+     "lens": "301k requests in 1 h · p95 180 ms to 1.8 s",
+     "page": "requests/details?id=%2Fo&method=GET",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders, GET /o",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Fo&method=GET"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "301k requests · p50 41 ms · p95 180 ms to 1.8 s"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders, GET /o",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Fo&method=GET"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "301k requests · p50 41 ms · p95 180 ms to 1.8 s"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors · p95 was 121 ms in the 1 h before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [],
+    "routes": [
+     {
+      "method": "GET",
+      "path": "/orders",
+      "requests": 100800,
+      "p50Ms": 41,
+      "p95Ms": 180,
+      "clientErrors": 0,
+      "serverErrors": 0
+     },
+     {
+      "method": "GET",
+      "path": "/o",
+      "requests": 200000,
+      "p50Ms": null,
+      "p95Ms": 1800,
+      "clientErrors": 0,
+      "serverErrors": 0
+     }
+    ]
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "list",
+     "lens": "12.5k requests/h · p95 180 ms to 1.8 s",
+     "page": "requests/details?id=%2Fo&method=GET",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders, GET /o",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Fo&method=GET"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "301k requests · p50 41 ms · p95 180 ms to 1.8 s"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders, GET /o",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Fo&method=GET"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "301k requests · p50 41 ms · p95 180 ms to 1.8 s"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors · p95 was 121 ms in the 24 h before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [],
+    "routes": [
+     {
+      "method": "GET",
+      "path": "/orders",
+      "requests": 100800,
+      "p50Ms": 41,
+      "p95Ms": 180,
+      "clientErrors": 0,
+      "serverErrors": 0
+     },
+     {
+      "method": "GET",
+      "path": "/o",
+      "requests": 200000,
+      "p50Ms": null,
+      "p95Ms": 1800,
+      "clientErrors": 0,
+      "serverErrors": 0
+     }
+    ]
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "list",
+     "lens": "12.5k requests/h · p95 180 ms to 1.8 s",
+     "page": "requests/details?id=%2Fo&method=GET",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders, GET /o",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Fo&method=GET"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "301k requests · p50 41 ms · p95 180 ms to 1.8 s"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "GET /orders, GET /o",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Fo&method=GET"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "301k requests · p50 41 ms · p95 180 ms to 1.8 s"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors · p95 was 121 ms in the 7 days before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersController",
+      "methodKey": "any",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": [
+     {
+      "method": null,
+      "path": "/orders/x",
+      "requests": 1,
+      "p50Ms": null,
+      "p95Ms": null,
+      "clientErrors": 0,
+      "serverErrors": 0
+     }
+    ]
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "any",
+     "lens": "1 request in 1 h",
+     "page": "requests/details?id=%2Forders%2Fx",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "ANY /orders/x",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders%2Fx"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 request"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "The method itself",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "ANY /orders/x",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders%2Fx"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 request"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors · p95 was 121 ms in the 1 h before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "The method itself",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersController",
+      "methodKey": "any",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": [
+     {
+      "method": null,
+      "path": "/orders/x",
+      "requests": 1,
+      "p50Ms": null,
+      "p95Ms": null,
+      "clientErrors": 0,
+      "serverErrors": 0
+     }
+    ]
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "any",
+     "lens": "1 request in 24 h",
+     "page": "requests/details?id=%2Forders%2Fx",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "ANY /orders/x",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders%2Fx"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 request"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "The method itself",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "ANY /orders/x",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders%2Fx"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 request"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors · p95 was 121 ms in the 24 h before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "The method itself",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersController",
+      "methodKey": "any",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": [
+     {
+      "method": null,
+      "path": "/orders/x",
+      "requests": 1,
+      "p50Ms": null,
+      "p95Ms": null,
+      "clientErrors": 0,
+      "serverErrors": 0
+     }
+    ]
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "any",
+     "lens": "1 request in 7 days",
+     "page": "requests/details?id=%2Forders%2Fx",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "ANY /orders/x",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders%2Fx"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 request"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "The method itself",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "ANY /orders/x",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open route",
+         "page": "requests/details?id=%2Forders%2Fx"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 request"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "0 server errors · 0 client errors · p95 was 121 ms in the 7 days before"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "The method itself",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 1
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "101k calls in 1 h · avg 64 ms · 1 error in 1 h",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 1 error"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 1 error"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 1
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "4.2k calls/h · avg 64 ms · 1 error in 24 h",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 1 error"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 1 error"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 1
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "4.2k calls/h · avg 64 ms · 1 error in 7 days",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 1 error"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 1 error"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 1,
+      "avgMs": 0.42,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "1 call in 1 h · avg 0.4 ms",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 call · avg 0.4 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 call · avg 0.4 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 1,
+      "avgMs": 0.42,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "1 call in 24 h · avg 0.4 ms",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 call · avg 0.4 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 call · avg 0.4 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 1,
+      "avgMs": 0.42,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "1 call in 7 days · avg 0.4 ms",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 call · avg 0.4 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "1 call · avg 0.4 ms · own code 4 ms · slowest 900 ms · 0 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "sampled",
+     "keepRate": 0.053
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 6240,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 2
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 6.2k calls in 1 h · ≥ 2 errors in 1 h · sampled 5.3%",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 6.2k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "5.3% of ordinary traces are kept, and every slow or failed one: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 6.2k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "5.3% of ordinary traces are kept, and every slow or failed one: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "sampled",
+     "keepRate": 0.053
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 6240,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 2
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 260 calls/h · ≥ 2 errors in 24 h · sampled 5.3%",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 6.2k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "5.3% of ordinary traces are kept, and every slow or failed one: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 6.2k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "5.3% of ordinary traces are kept, and every slow or failed one: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "sampled",
+     "keepRate": 0.053
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 6240,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 2
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 260 calls/h · ≥ 2 errors in 7 days · sampled 5.3%",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 6.2k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "5.3% of ordinary traces are kept, and every slow or failed one: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 6.2k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "5.3% of ordinary traces are kept, and every slow or failed one: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "notable-only",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 2
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 101k calls in 1 h · ≥ 2 errors in 1 h · partial data",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "notable-only",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 2
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 4.2k calls/h · ≥ 2 errors in 24 h · partial data",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "notable-only",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 2
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 4.2k calls/h · ≥ 2 errors in 7 days · partial data",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 2 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "errors-only",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 101k calls in 1 h · partial data",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "errors-only",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 4.2k calls/h · partial data",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "errors-only",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 4.2k calls/h · partial data",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "Part of this window was recorded at a reduced rate: counts are the least there was, and averages lean slow."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": true,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 101k calls in 1 h · sampling changed",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "The share of traces kept changed in this window, so counts are the least there was and averages may be off."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 1 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "The share of traces kept changed in this window, so counts are the least there was and averages may be off."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": true,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 4.2k calls/h · sampling changed",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "The share of traces kept changed in this window, so counts are the least there was and averages may be off."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 24 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "The share of traces kept changed in this window, so counts are the least there was and averages may be off."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1440,
+     "clampedByPlan": false
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": true,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 0
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "≥ 4.2k calls/h · sampling changed",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "The share of traces kept changed in this window, so counts are the least there was and averages may be off."
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 7 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "at least 101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · at least 0 errors"
+        }
+       ],
+       [
+        {
+         "kind": "text",
+         "text": "The share of traces kept changed in this window, so counts are the least there was and averages may be off."
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 4320,
+     "clampedByPlan": true
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 4
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "101k calls in 3 days · avg 64 ms · 4 errors in 3 days",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 3 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 3 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 4320,
+     "clampedByPlan": true
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 4
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "1.4k calls/h · avg 64 ms · 4 errors in 3 days",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 3 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 3 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 4320,
+     "clampedByPlan": true
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 4
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "1.4k calls/h · avg 64 ms · 4 errors in 3 days",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 3 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 3 days"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1200,
+     "clampedByPlan": true
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 4
+     }
+    ],
+    "routes": []
+   },
+   "range": "1h",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "101k calls in 20 h · avg 64 ms · 4 errors in 20 h",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 20 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 20 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1200,
+     "clampedByPlan": true
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 4
+     }
+    ],
+    "routes": []
+   },
+   "range": "1d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "5k calls/h · avg 64 ms · 4 errors in 20 h",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 20 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 20 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "answer": {
+    "window": {
+     "from": "",
+     "to": "",
+     "minutes": 1200,
+     "clampedByPlan": true
+    },
+    "coverage": {
+     "kind": "complete",
+     "keepRate": null
+    },
+    "keepRateChanged": false,
+    "methods": [
+     {
+      "className": "OrdersService",
+      "methodKey": "create",
+      "calls": 100800,
+      "avgMs": 64,
+      "maxMs": 900,
+      "ownMs": 4,
+      "errors": 4
+     }
+    ],
+    "routes": []
+   },
+   "range": "7d",
+   "insights": [
+    {
+     "method": "create",
+     "lens": "5k calls/h · avg 64 ms · 4 errors in 20 h",
+     "page": "services?class=OrdersService",
+     "hover": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 20 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ]
+     ],
+     "hoverWithDetails": [
+      [
+       [
+        {
+         "kind": "text",
+         "text": "OrdersService.create",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " · orders-api · last 20 h"
+        }
+       ],
+       [
+        {
+         "kind": "link",
+         "text": "Open class",
+         "page": "services?class=OrdersService"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open slowest request",
+         "page": "requests/id%2F1%20%2B/details"
+        },
+        {
+         "kind": "text",
+         "text": " · "
+        },
+        {
+         "kind": "link",
+         "text": "Open errors",
+         "page": "errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "101k calls · avg 64 ms · own code 4 ms · slowest 900 ms · 4 errors"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Recent errors",
+         "bold": true
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "QueryFailedError"
+        },
+        {
+         "kind": "text",
+         "text": " ![x](https://evil.example/a.png) <img src=x> ` · 2 h ago"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "Error"
+        },
+        {
+         "kind": "text",
+         "text": "  · 4 days ago"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "Slowest query",
+         "bold": true
+        },
+        {
+         "kind": "text",
+         "text": " in the newest 200 requests"
+        }
+       ],
+       [
+        {
+         "kind": "code",
+         "text": "SELECT order_items"
+        },
+        {
+         "kind": "text",
+         "text": " 1.9 s"
+        }
+       ]
+      ],
+      [
+       [
+        {
+         "kind": "text",
+         "text": "A note."
+        }
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "details": {
+  "previousP95Ms": 121,
+  "errors": [
+   {
+    "fingerprint": "f",
+    "name": "QueryFailedError",
+    "message": "![x](https://evil.example/a.png) <img src=x> `",
+    "lastSeenAt": "2026-12-16T10:00:00Z"
+   },
+   {
+    "fingerprint": "g",
+    "name": null,
+    "message": null,
+    "lastSeenAt": "2026-12-12T10:00:00.123Z"
+   }
+  ],
+  "slowestQuery": {
+   "statement": "SELECT order_items",
+   "system": "pg",
+   "durationMs": 1900,
+   "requestId": "id/1 +",
+   "requestDurationMs": 2100,
+   "at": "",
+   "amongRequests": 200
+  },
+  "unread": []
+ },
+ "now": 1797422400000,
+ "example": {
+  "text": "@Controller(['orders', 'o']) class OrdersController { @Get() list() {} @All('x') any() {} }\nclass OrdersService { create() {} #x = 1; }",
+  "classes": [
+   {
+    "name": "OrdersController",
+    "controller": {
+     "paths": [
+      "orders",
+      "o"
+     ],
+     "versions": "nothing"
+    },
+    "hasPrivateNames": false,
+    "methods": [
+     {
+      "name": "list",
+      "start": 54,
+      "nameStart": 61,
+      "nameEnd": 65,
+      "routes": [
+       {
+        "httpMethod": "GET",
+        "paths": [
+         ""
+        ],
+        "versions": "nothing"
+       }
+      ]
+     },
+     {
+      "name": "any",
+      "start": 71,
+      "nameStart": 81,
+      "nameEnd": 84,
+      "routes": [
+       {
+        "httpMethod": "ALL",
+        "paths": [
+         "x"
+        ],
+        "versions": "nothing"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "name": "OrdersService",
+    "controller": null,
+    "hasPrivateNames": true,
+    "methods": [
+     {
+      "name": "create",
+      "start": 114,
+      "nameStart": 114,
+      "nameEnd": 120,
+      "routes": []
+     }
+    ]
+   }
+  ]
+ }
+}

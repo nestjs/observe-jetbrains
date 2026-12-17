@@ -1,0 +1,7 @@
+<idea-plugin>
+  <id>com.nestjs.observe</id>
+  <name>NestJS Observe</name>
+  <vendor url="https://observe.nestjs.com">NestJS</vendor>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>JavaScript</depends>
+</idea-plugin>
