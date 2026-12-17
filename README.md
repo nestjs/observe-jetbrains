@@ -7,6 +7,10 @@ Production numbers above the methods of your NestJS code, from [NestJS Observe](
 - **Hover** a method's name for p50, client errors, the p95 of the period before, recent errors and the slowest query, under the documentation the IDE shows anyway.
 - **Click** a line to open its page in the dashboard.
 
+![Requests and p95 above a route, with its hover open](docs/pictures/hover.png)
+
+![Calls, averages and errors above the methods of a service](docs/pictures/service.png)
+
 A method with no line has no data in the time range. That can also mean its calls were not recorded, so it never means "unused".
 
 ## Set up
@@ -45,6 +49,8 @@ The sign-in token is read-only, lasts 90 days and is kept in the IDE's password 
 - queue, cron and microservice handlers get method numbers, not job numbers
 
 If routes show no numbers, your app probably mounts them under a prefix the plugin could not read, for example with `RouterModule`. Set the route prefix in **Settings | Tools | NestJS Observe**.
+
+If the status bar says **Observe: project not trusted**, trust the project: until you do, the IDE keeps plugins out of its files.
 
 If you see no lines at all, check that **Settings | Editor | Inlay Hints | Code vision** is on.
 

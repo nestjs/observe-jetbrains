@@ -1,0 +1,70 @@
+@file:Suppress("UnstableApiUsage")
+package com.nestjs.observe
+import com.intellij.codeInsight.codeVision.CodeVisionHost
+import com.intellij.ide.ui.laf.UiThemeProviderListManager
+import com.intellij.ide.ui.laf.darcula.DarculaLaf
+import com.intellij.lang.documentation.ide.documentationComponent
+import com.intellij.lang.documentation.ide.IdeDocumentationTargetProvider
+import com.intellij.openapi.application.ReadAction
+import com.intellij.openapi.editor.colors.EditorColorsManager
+import com.intellij.openapi.editor.colors.impl.EditorColorsSchemeImpl
+import com.intellij.openapi.editor.ex.EditorEx
+import com.intellij.openapi.util.JDOMUtil
+import com.intellij.testFramework.PlatformTestUtil
+import com.intellij.testFramework.TestModeFlags
+import com.intellij.ui.JBColor
+import java.awt.*
+import java.awt.geom.RoundRectangle2D
+import java.awt.image.BufferedImage
+import java.io.File
+import javax.imageio.ImageIO
+import javax.swing.JComponent
+import javax.swing.UIManager
+class DocShot : EditorTest() {
+    override fun shouldRunTest() = name == "test shot"
+    private val example = File(System.getProperty("user.home"), "Projects/observe-vscode/examples/orders-api")
+    private fun settle(ms: Long) { val end = System.currentTimeMillis() + ms; while (System.currentTimeMillis() < end) { PlatformTestUtil.dispatchAllInvocationEventsInIdeEventQueue(); Thread.sleep(20) } }
+    private fun layout(c: Component) { c.doLayout(); if (c is Container) c.components.forEach(::layout) }
+    private fun image(w: Int, h: Int, draw: (Graphics2D) -> Unit) = BufferedImage(w * 2, h * 2, BufferedImage.TYPE_INT_RGB).also {
+        val g = it.createGraphics(); g.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON); g.scale(2.0, 2.0); draw(g); g.dispose() }
+    private fun shot(path: String, name: String, w: Int, h: Int, lines: Int, hoverOn: String?) {
+        val old = myFixture.findFileInTempDir(path)
+        myFixture.configureFromExistingVirtualFile(old)
+        myFixture.doHighlighting()
+        val e = myFixture.editor as EditorEx
+        PlatformTestUtil.waitWithEventsDispatching("lines", { e.inlayModel.getBlockElementsInRange(0, e.document.textLength).size >= lines }, 25)
+        e.settings.isLineNumbersShown = true; e.settings.isFoldingOutlineShown = true; e.settings.isCaretRowShown = false; e.settings.isRightMarginShown = false
+        e.setVerticalScrollbarVisible(false); e.setHorizontalScrollbarVisible(false)
+        val c = e.component; c.setSize(w, h); repeat(3) { layout(c); settle(150) }
+        var hover: JComponent? = null; var at = Point()
+        if (hoverOn != null) {
+            documentation("$hoverOn(")
+            val offset = e.document.text.indexOf("$hoverOn(")
+            val t = inBackground { ReadAction.compute<_, Throwable> { IdeDocumentationTargetProvider.getInstance(project).documentationTargets(e, myFixture.file, offset).first().let { it.createPointer() to it.computePresentation() } } }
+            hover = documentationComponent(project, t.first, t.second, testRootDisposable).getComponent() as JComponent
+            settle(3000); val ps = hover.preferredSize; hover.setSize(ps.width + 8, ps.height + 4); repeat(3) { layout(hover); settle(200) }
+            println("HOVER ${hover.preferredSize}")
+            val p = e.offsetToXY(offset); at = Point(p.x + e.gutterComponentEx.width, p.y + e.lineHeight + 4)
+        }
+        ImageIO.write(image(w, h) { g ->
+            g.color = e.backgroundColor; g.fillRect(0, 0, w, h); c.paint(g)
+            hover?.let { g.translate(at.x, at.y); val r = RoundRectangle2D.Float(0f, 0f, it.width.toFloat(), it.height.toFloat(), 16f, 16f)
+                val clip = g.clip; g.clip(r); it.paint(g); g.clip = clip; g.color = Color(0x5A5D63); g.draw(r) }
+        }, "png", File("build/$name.png")); println("DONE $name")
+    }
+    fun `test shot`() {
+        com.intellij.openapi.util.IconLoader.activate(); com.intellij.ui.IconManager.Companion.activate(null)
+        UIManager.setLookAndFeel(DarculaLaf())
+        val theme = UiThemeProviderListManager().findThemeById("Islands Dark")!!
+        theme.installTheme(UIManager.getLookAndFeelDefaults()); theme.installTheme(UIManager.getDefaults()); JBColor.setDark(true)
+        TestModeFlags.set(CodeVisionHost.isCodeVisionTestKey, true, testRootDisposable)
+        val m = EditorColorsManager.getInstance(); val before = m.globalScheme
+        val scheme = EditorColorsSchemeImpl(m.getScheme("Darcula")); scheme.readExternal(JDOMUtil.load(javaClass.getResourceAsStream("/themes/expUI/expUI_darkScheme.xml")!!)); scheme.name = "Docs dark"
+        m.addColorScheme(scheme); m.setGlobalScheme(scheme)
+        try {
+            example.resolve("src").walk().filter { it.extension == "ts" && it.name != "main.ts" }.forEach { myFixture.addFileToProject(it.relativeTo(example).path, it.readText()) }
+            shot("src/orders/orders.controller.ts", "webstorm-hover", 800, 770, 3, "findOne")
+            shot("src/orders/orders.service.ts", "webstorm-service", 800, 812, 4, null)
+        } finally { m.setGlobalScheme(before); JBColor.setDark(false) }
+    }
+}
