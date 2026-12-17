@@ -12,6 +12,7 @@ import com.intellij.ui.dsl.builder.columns
 import com.intellij.ui.dsl.builder.panel
 import com.intellij.ui.dsl.builder.toNullableProperty
 import com.nestjs.observe.core.TimeRange
+import javax.swing.JList
 
 class ObserveConfigurable(private val project: Project) : BoundConfigurable("NestJS Observe") {
     private val settings = ObserveSettings.get()
@@ -24,7 +25,7 @@ class ObserveConfigurable(private val project: Project) : BoundConfigurable("Nes
                 .comment("When off, nothing is requested.")
         }
         row("Time range:") {
-            comboBox(TimeRange.entries, SimpleListCellRenderer.create("") { "Last ${it.label}" })
+            comboBox(TimeRange.entries, RangeRenderer())
                 .bindItem(settings::range.toNullableProperty())
         }
         row("Route prefix in this project:") {
@@ -49,5 +50,12 @@ class ObserveConfigurable(private val project: Project) : BoundConfigurable("Nes
         super.apply()
         ObserveListener.publish(sessionChanged = settings.apiUrl != server)
         ObserveProject.get(project).reset(keepAnswers = true)
+    }
+}
+
+/** Its factory methods are either on their way out or not open to plugins yet, depending on the version. */
+private class RangeRenderer : SimpleListCellRenderer<TimeRange?>() {
+    override fun customize(list: JList<out TimeRange?>, value: TimeRange?, index: Int, selected: Boolean, focused: Boolean) {
+        text = value?.let { "Last ${it.label}" }.orEmpty()
     }
 }

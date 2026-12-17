@@ -7,7 +7,7 @@ import com.intellij.openapi.actionSystem.CommonDataKeys
 import com.intellij.openapi.actionSystem.ToggleAction
 import com.intellij.openapi.application.ReadAction
 import com.intellij.openapi.application.ModalityState
-import com.intellij.openapi.fileEditor.FileEditorManager
+import com.intellij.openapi.fileEditor.OpenFileDescriptor
 import com.intellij.openapi.fileTypes.FileTypeManager
 import com.intellij.openapi.options.ShowSettingsUtil
 import com.intellij.openapi.project.DumbAwareAction
@@ -114,7 +114,7 @@ class ShowSentAction : ObserveAction() {
                 val type = FileTypeManager.getInstance().getFileTypeByFileName("sent.json5")
                 val page = LightVirtualFile("Sent to NestJS Observe", type, text)
                 page.isWritable = false
-                FileEditorManager.getInstance(project).openFile(page, true)
+                OpenFileDescriptor(project, page).navigate(true)
             }
             .submit(AppExecutorUtil.getAppExecutorService())
     }

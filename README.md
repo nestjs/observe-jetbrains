@@ -1,6 +1,6 @@
 # NestJS Observe for JetBrains IDEs
 
-Production numbers above the methods of your NestJS code, from [NestJS Observe](https://observe.nestjs.com). For WebStorm, and IntelliJ IDEA with JavaScript support, from 2025.3 on. Tested on WebStorm 2025.3 so far; newer versions and IntelliJ IDEA are not tested yet.
+Production numbers above the methods of your NestJS code, from [NestJS Observe](https://observe.nestjs.com). For WebStorm, and IntelliJ IDEA with JavaScript support, from 2025.3 on. Tested on WebStorm 2025.3; on WebStorm and IntelliJ IDEA 2026.3.1 JetBrains' compatibility check passes.
 
 - **Routes** show requests an hour, p95 and server errors.
 - **Other methods** show calls an hour, the average and errors.

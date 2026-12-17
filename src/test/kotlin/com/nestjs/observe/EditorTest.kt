@@ -48,6 +48,9 @@ import java.util.concurrent.Callable
 import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.Executors
 import javax.swing.JCheckBox
+import javax.swing.JComboBox
+import javax.swing.JLabel
+import javax.swing.JList
 import javax.swing.JTextField
 
 /** The plugin in an editor, against a stand-in for the Observe API. */
@@ -391,6 +394,10 @@ class EditorTest : BasePlatformTestCase() {
             val content = page.createComponent()!!
             page.reset()
             assertFalse(page.isModified)
+            @Suppress("UNCHECKED_CAST")
+            val ranges = UIUtil.findComponentOfType(content, JComboBox::class.java) as JComboBox<Any?>
+            val shown = ranges.renderer.getListCellRendererComponent(JList(), ranges.selectedItem, -1, false, false)
+            assertEquals("Last 24 h", (shown as JLabel).text)
             UIUtil.findComponentOfType(content, JCheckBox::class.java)!!.isSelected = false
             UIUtil.findComponentsOfType(content, JTextField::class.java).first().text = " gateway "
             assertTrue(page.isModified)

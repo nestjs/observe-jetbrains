@@ -38,6 +38,10 @@ intellijPlatform {
         }
     }
     pluginVerification {
-        ides { current() }
+        ides {
+            // Other versions on this machine: -PverifyIdes=/path/WebStorm.app,/path/IntelliJ IDEA.app
+            val others = providers.gradleProperty("verifyIdes").orNull?.split(",").orEmpty().filter { it.isNotBlank() }
+            if (others.isEmpty()) current() else others.forEach { local(file(it.trim())) }
+        }
     }
 }
