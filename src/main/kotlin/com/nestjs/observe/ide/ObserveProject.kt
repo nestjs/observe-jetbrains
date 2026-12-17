@@ -19,7 +19,6 @@ import com.intellij.openapi.fileEditor.FileEditorManagerListener
 import com.intellij.openapi.progress.ProgressManager
 import com.intellij.openapi.project.DumbService
 import com.intellij.openapi.project.Project
-import com.intellij.openapi.startup.ProjectActivity
 import com.intellij.openapi.vfs.VirtualFile
 import com.intellij.openapi.vfs.VirtualFileManager
 import com.intellij.openapi.vfs.newvfs.BulkFileListener
@@ -54,6 +53,8 @@ import com.nestjs.observe.core.targetsOf
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import java.time.Instant
 import java.util.concurrent.Callable
@@ -84,7 +85,8 @@ class ObserveProject(private val project: Project, private val scope: CoroutineS
 
     /** Each open file's methods as of its last save. */
     private val saved = ConcurrentHashMap<VirtualFile, List<Target>>()
-    private val settingUp = AtomicBoolean()
+    private val settingUp = Mutex()
+    private val triedByName = AtomicBoolean()
 
     @Volatile
     var failure: ApiFailure? = null
@@ -99,10 +101,10 @@ class ObserveProject(private val project: Project, private val scope: CoroutineS
             subscribe(
                 ObserveListener.TOPIC,
                 ObserveListener { sessionChanged ->
-                    reset(keepAnswers = !sessionChanged)
                     if (sessionChanged) {
-                        chooseByName()
+                        triedByName.set(false)
                     }
+                    reset(keepAnswers = !sessionChanged)
                 },
             )
             subscribe(
@@ -155,8 +157,12 @@ class ObserveProject(private val project: Project, private val scope: CoroutineS
      * action and the indexes.
      */
     fun fileState(file: PsiFile): FileState? {
-        val selection = selection ?: return null
         if (!settings.enabled || Session.get().token == null || !isApplicationCode(file.virtualFile)) {
+            return null
+        }
+        val selection = selection
+        if (selection == null) {
+            chooseByName()
             return null
         }
         val targets = targets(file)
@@ -314,9 +320,12 @@ class ObserveProject(private val project: Project, private val scope: CoroutineS
 
     fun signIn() = SignInTask(project).queue()
 
-    /** At startup and after a change of account: quietly, when a name settles it. */
-    fun chooseByName() {
-        if (selection == null && Session.get().token != null) {
+    /**
+     * Quietly, when a name settles it: once, and only when code of a Nest
+     * application is being looked at. A project without any asks nothing.
+     */
+    private fun chooseByName() {
+        if (triedByName.compareAndSet(false, true)) {
             scope.launch { setUp(ask = false) }
         }
     }
@@ -326,26 +335,21 @@ class ObserveProject(private val project: Project, private val scope: CoroutineS
         scope.launch { setUp(ask = true) }
     }
 
-    private suspend fun setUp(ask: Boolean) {
-        if (!settingUp.compareAndSet(false, true)) {
-            return
+    /** One at a time: signing in can set off both of the above. */
+    private suspend fun setUp(ask: Boolean) = settingUp.withLock {
+        if (!ask && selection != null) {
+            return@withLock
         }
-        try {
-            val answer = projects() ?: return
-            if (answer.projects.any { it.id == selection?.projectId }) {
-                return
-            }
-            val hints = smartReadAction(project) { facts.applicationHints() }
-            val guess = guessApplication(answer.projects, hints)
-            if (guess != null) {
-                select(guess.project, guess.application)
-                notifyChosen(project, guess)
-            } else if (ask) {
-                withContext(Dispatchers.Main) { pickApplication(project, answer, ::select) }
-            }
-        } finally {
-            settingUp.set(false)
-            redraw()
+        val answer = projects() ?: return@withLock
+        if (answer.projects.any { it.id == selection?.projectId }) {
+            return@withLock
+        }
+        val guess = guessApplication(answer.projects, smartReadAction(project) { facts.applicationHints() })
+        if (guess != null) {
+            select(guess.project, guess.application)
+            notifyChosen(project, guess)
+        } else if (ask) {
+            withContext(Dispatchers.Main) { pickApplication(project, answer, ::select) }
         }
     }
 
@@ -411,10 +415,4 @@ private fun <T> within(ms: Long, compute: () -> T?): T? {
         }
     }
     return null
-}
-
-class ObserveStartup : ProjectActivity {
-    override suspend fun execute(project: Project) {
-        ObserveProject.get(project).chooseByName()
-    }
 }

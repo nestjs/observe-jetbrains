@@ -1,7 +1,11 @@
 package com.nestjs.observe
 
+import com.google.gson.JsonObject
+import com.nestjs.observe.core.AnswerWindow
+import com.nestjs.observe.core.Coverage
 import com.nestjs.observe.core.DetailsAnswer
 import com.nestjs.observe.core.InsightsAnswer
+import com.nestjs.observe.core.RouteNumbers
 import com.nestjs.observe.core.RoutingSetup
 import com.nestjs.observe.core.Scope
 import com.nestjs.observe.core.TimeRange
@@ -39,6 +43,27 @@ class CoreParityTest {
                     )
                 }
             }
+        }
+    }
+
+    @Test
+    fun `takes the same one of several spellings a handler is recorded under`() {
+        val classes = Parity.classesOf(JsonObject().apply { add("classes", Parity.root["matchClasses"]) })
+        val cases = Parity.root.getAsJsonArray("matches").map { it.asJsonObject }
+        assertTrue(cases.size > 100)
+        for (case in cases) {
+            val answer = InsightsAnswer(
+                AnswerWindow(1440.0, false), Coverage(Coverage.Kind.COMPLETE, null), false, emptyList(),
+                case.getAsJsonArray("rows").map { Parity.gson.fromJson(it, RouteNumbers::class.java) },
+            )
+            val targets = targetsOf(classes, Parity.setupOf(Parity.setups[case["setup"].asInt]), case["prefix"].asString)
+            assertEquals(
+                "$case",
+                case.getAsJsonArray("matched").map { it.asJsonObject }
+                    .map { node -> node["method"].asString to node.getAsJsonArray("routes").map { it.asString } },
+                matchInsights(targets, answer)
+                    .map { insight -> insight.target.method.name to insight.routes.map { "${it.method} ${it.path}" } },
+            )
         }
     }
 

@@ -19,7 +19,6 @@
   <depends>JavaScript</depends>
 
   <extensions defaultExtensionNs="com.intellij">
-    <postStartupActivity implementation="com.nestjs.observe.ide.ObserveStartup"/>
     <codeInsight.codeVisionProvider implementation="com.nestjs.observe.ide.ObserveCodeVision"/>
     <config.codeVisionGroupSettingProvider implementation="com.nestjs.observe.ide.ObserveCodeVisionSettings"/>
     <lang.documentationProvider language="TypeScript" order="first"

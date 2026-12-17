@@ -15,8 +15,10 @@ import com.nestjs.observe.core.HttpSender
 import com.nestjs.observe.core.ObserveApi
 import com.nestjs.observe.core.httpSender
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import java.util.concurrent.atomic.AtomicBoolean
 
 /** Heard by every open project: the sign-in or an IDE-wide setting changed. */
 fun interface ObserveListener {
@@ -44,11 +46,17 @@ class Session(private val scope: CoroutineScope) {
     @Volatile
     private var current: Stored? = null
 
+    private val changed = AtomicBoolean()
+
     /** The keychain is read once, off the UI thread: it may ask to be unlocked. */
-    private val loading = scope.launch(Dispatchers.IO, start = kotlinx.coroutines.CoroutineStart.LAZY) {
+    private val loading = scope.launch(Dispatchers.IO, start = CoroutineStart.LAZY) {
         val stored = PasswordSafe.instance.getPassword(attributes)
-        current = runCatching { Gson().fromJson(stored, Stored::class.java) }.getOrNull()
-        ObserveListener.publish(sessionChanged = true)
+        val known = runCatching { Gson().fromJson(stored, Stored::class.java) }.getOrNull()
+        // Not over a sign-in or sign-out made while the keychain was being read.
+        if (changed.compareAndSet(false, true)) {
+            current = known
+            ObserveListener.publish(sessionChanged = true)
+        }
     }
 
     /** Null also while it is being read; `ObserveListener` tells when it is. */
@@ -81,6 +89,7 @@ class Session(private val scope: CoroutineScope) {
     fun signOut() = store(null)
 
     private fun store(value: Stored?) {
+        changed.set(true)
         current = value
         scope.launch(Dispatchers.IO) {
             PasswordSafe.instance.set(attributes, value?.let { Credentials("token", Gson().toJson(it)) })

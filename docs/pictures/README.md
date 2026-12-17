@@ -1,0 +1,1 @@
+Drawn in WebStorm 2025.3's dark theme without opening the IDE, with made-up numbers. `Shot.kt.txt` is the test that drew them: copy it to `src/test/kotlin/com/nestjs/observe/Shot.kt`, open up `EditorTest` and its helpers for it, run it, and remove it again.

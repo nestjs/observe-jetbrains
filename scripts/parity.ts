@@ -150,6 +150,18 @@ const answers: any[] = [
   { ...base, methods: [method({ errors: 4 })], window: { from: "", to: "", minutes: 4320, clampedByPlan: true } },
   { ...base, methods: [method({ errors: 4 })], window: { from: "", to: "", minutes: 1200, clampedByPlan: true } },
 ];
+// The same handler recorded under several spellings: which of them is the one.
+const matchTargets = `@Controller({ path: 'orders', version: ['1', '2'] }) class OrdersController {
+  @Get() list() {} @All('any') any() {} @Version(VERSION_NEUTRAL) @Get('plain') plain() {} }`;
+const rowSets = [
+  ["/api/v1/orders", "/api/v2/orders", "/orders", "/api/orders"],
+  ["/v1/orders", "/orders", "/api/orders"],
+  ["/api/orders", "/orders"],
+  ["/orders"],
+  ["/gateway/v1/orders", "/api/v1/orders", "/orders"],
+  ["/gateway/orders", "/api/v1/orders"],
+  ["/api/v1/orders/any", "/orders/any", "/api/orders/plain", "/v1/orders/plain"],
+];
 const now = Date.parse("2026-12-16T12:00:00Z");
 
 writeFileSync(process.argv[2]!, JSON.stringify({
@@ -171,6 +183,12 @@ writeFileSync(process.argv[2]!, JSON.stringify({
       hoverWithDetails: hoverBlocks(insight, answer, range, "orders-api", details as any, ["A note."], now),
     })),
   }))),
+  matches: setups.flatMap((setup, at) => ["", "gateway/"].flatMap((prefix) => rowSets.map((paths) => {
+    const rows = paths.flatMap((path, i) => [route({ path, requests: i + 1 }), route({ path, method: "POST", requests: 100 + i })]);
+    const matched = matchInsights(targetsOf(parseSource(matchTargets), parseRoutingSetup(setup), prefix), { ...base, routes: rows } as any);
+    return { setup: at, prefix, rows, matched: matched.map(({ target, routes }) => ({ method: target.method.name, routes: routes.map((r) => `${r.method} ${r.path}`) })) };
+  }))),
+  matchClasses: parseSource(matchTargets).map(plainClass),
   details, now,
   example: { text: example, classes: parseSource(example).map(plainClass) },
 }, null, 1));

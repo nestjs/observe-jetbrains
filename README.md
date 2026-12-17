@@ -1,6 +1,6 @@
 # NestJS Observe for JetBrains IDEs
 
-Production numbers above the methods of your NestJS code, from [NestJS Observe](https://observe.nestjs.com). For WebStorm, and IntelliJ IDEA with JavaScript support, 2025.3 and newer.
+Production numbers above the methods of your NestJS code, from [NestJS Observe](https://observe.nestjs.com). For WebStorm, and IntelliJ IDEA with JavaScript support, from 2025.3 on. Tested on WebStorm 2025.3 so far; newer versions and IntelliJ IDEA are not tested yet.
 
 - **Routes** show requests an hour, p95 and server errors.
 - **Other methods** show calls an hour, the average and errors.
@@ -13,7 +13,7 @@ A method with no line has no data in the time range. That can also mean its call
 
 1. Have a service reporting to NestJS Observe on a paid plan.
 2. Open its folder and choose **Tools | NestJS Observe | Sign In**. Your browser opens and asks you to approve read-only access.
-3. The application is matched by name. When no name matches, you pick it once per project.
+3. The application is matched by name, the first time you open code of a NestJS application. When no name matches, you pick it once per project.
 
 The status bar item has the time range (1 hour, 24 hours or 7 days), the on/off switch and sign out.
 

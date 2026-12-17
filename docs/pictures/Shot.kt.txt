@@ -1,0 +1,89 @@
+@file:Suppress("UnstableApiUsage")
+package com.nestjs.observe
+import com.intellij.ide.DataManager
+import com.intellij.ide.ui.laf.UiThemeProviderListManager
+import com.intellij.ide.ui.laf.darcula.DarculaLaf
+import com.intellij.lang.documentation.ide.documentationComponent
+import com.intellij.lang.documentation.ide.IdeDocumentationTargetProvider
+import com.intellij.openapi.application.ReadAction
+import com.intellij.openapi.editor.colors.EditorColorsManager
+import com.intellij.openapi.util.Disposer
+import com.intellij.testFramework.PlatformTestUtil
+import com.intellij.ui.JBColor
+import com.intellij.util.ui.UIUtil
+import com.nestjs.observe.ide.ObserveConfigurable
+import com.nestjs.observe.ide.ObserveStatusBar
+import java.awt.Component
+import java.awt.Container
+import java.awt.image.BufferedImage
+import java.io.File
+import javax.imageio.ImageIO
+import javax.swing.JComponent
+import javax.swing.JPanel
+import javax.swing.UIManager
+class Shot : EditorTest() {
+    override fun shouldRunTest() = name == "test shot"
+    private fun settle(ms: Long) { val end = System.currentTimeMillis() + ms; while (System.currentTimeMillis() < end) { PlatformTestUtil.dispatchAllInvocationEventsInIdeEventQueue(); Thread.sleep(20) } }
+    private fun layout(c: Component) { c.doLayout(); if (c is Container) c.components.forEach(::layout) }
+    private fun tree(c: Component, d: Int = 0): String = " ".repeat(d) + c.javaClass.simpleName + " " + c.bounds + " v=" + c.isVisible + "\n" + ((c as? Container)?.components?.joinToString("") { tree(it, d + 1) } ?: "")
+    private fun save(c: JComponent, w: Int, h: Int, name: String) {
+        c.setSize(w, h); repeat(3) { layout(c); settle(150) }
+        val pad = 16
+        val img = BufferedImage((w + 2 * pad) * 2, (h + 2 * pad) * 2, BufferedImage.TYPE_INT_RGB)
+        val g = img.createGraphics(); g.color = UIUtil.getPanelBackground(); g.fillRect(0, 0, img.width, img.height)
+        g.scale(2.0, 2.0); g.translate(pad, pad); c.paint(g)
+        ImageIO.write(img, "png", File("build/$name.png"))
+    }
+    private fun step(name: String, run: () -> Unit) = try { run(); println("DONE $name") } catch (e: Throwable) { println("FAIL $name $e\n" + e.stackTrace.take(12).joinToString("\n")) }
+    fun `test shot`() {
+        UIManager.setLookAndFeel(DarculaLaf())
+        val theme = UiThemeProviderListManager().findThemeById("Islands Dark")!!
+        theme.installTheme(UIManager.getLookAndFeelDefaults()); theme.installTheme(UIManager.getDefaults())
+        JBColor.setDark(true)
+        val m = EditorColorsManager.getInstance(); val before = m.globalScheme
+        m.setGlobalScheme(m.getScheme("Islands Dark") ?: m.getScheme("Darcula")!!)
+        try {
+            openController(); linesOnceAsked()
+            documentation("findOne")
+            step("hover") {
+                val offset = myFixture.editor.document.text.indexOf("findOne")
+                val request = inBackground { ReadAction.compute<_, Throwable> {
+                    IdeDocumentationTargetProvider.getInstance(project).documentationTargets(myFixture.editor, myFixture.file, offset).first().let { it.createPointer() to it.computePresentation() } } }
+                val c = documentationComponent(project, request.first, request.second, testRootDisposable).getComponent() as JComponent
+                settle(3000); c.setSize(620, 420); layout(c); settle(500)
+                println("HOVER " + c.preferredSize); save(c, 620, 420, "dark-hover")
+            }
+            step("status") {
+                val w = ObserveStatusBar(project); Disposer.register(testRootDisposable, w)
+                w.setEditor(myFixture.editor)
+                val state = inBackground { ReadAction.compute<_, Throwable> {
+                    ObserveStatusBar::class.java.getDeclaredMethod("getWidgetState", com.intellij.openapi.vfs.VirtualFile::class.java).apply { isAccessible = true }.invoke(w, myFixture.file.virtualFile) } }
+                com.intellij.openapi.wm.impl.status.EditorBasedStatusBarPopup::class.java.declaredMethods.first { it.name == "updateComponent" && it.parameterCount == 1 }.apply { isAccessible = true }.invoke(w, state)
+                val c = w.component; c.isVisible = true
+                val popup = ObserveStatusBar::class.java.getDeclaredMethod("createPopup", com.intellij.openapi.actionSystem.DataContext::class.java).apply { isAccessible = true }
+                    .invoke(w, com.intellij.openapi.actionSystem.impl.SimpleDataContext.builder().add(com.intellij.openapi.actionSystem.CommonDataKeys.PROJECT, project).add(com.intellij.openapi.actionSystem.CommonDataKeys.VIRTUAL_FILE, myFixture.file.virtualFile).build()) as com.intellij.openapi.ui.popup.ListPopup
+                println("ITEMS " + popup.listStep.values.map { (popup.listStep as com.intellij.openapi.ui.popup.ListPopupStep<Any>).getTextFor(it as Any) })
+                println(tree(c) + c.preferredSize)
+                settle(1500)
+                @Suppress("UNCHECKED_CAST") val list = (popup as com.intellij.ui.popup.list.ListPopupImpl).list as javax.swing.JList<Any>
+                val rows = (0 until list.model.size).map { i ->
+                    val r = (list.cellRenderer as javax.swing.ListCellRenderer<Any>).getListCellRendererComponent(list, list.model.getElementAt(i), i, i == 0, i == 0)
+                    val h = r.preferredSize.height; r.setSize(330, h); repeat(3) { layout(r) }
+                    BufferedImage(660, h * 2, BufferedImage.TYPE_INT_RGB).also { im -> val g = im.createGraphics(); g.color = list.background; g.fillRect(0, 0, 660, h * 2); g.scale(2.0, 2.0); r.paint(g) }
+                }
+                val total = rows.sumOf { it.height }
+                val img = BufferedImage(724, total + 140, BufferedImage.TYPE_INT_RGB); val g = img.createGraphics()
+                g.color = UIUtil.getPanelBackground(); g.fillRect(0, 0, img.width, img.height)
+                g.color = list.background; g.fillRoundRect(24, 24, 676, total + 16, 20, 20)
+                var y = 32; rows.forEach { g.drawImage(it, 32, y, null); y += it.height }
+                c.setSize(c.preferredSize.width, 24); g.translate(32, total + 68); g.scale(2.0, 2.0); c.paint(g)
+                ImageIO.write(img, "png", File("build/dark-status.png"))
+            }
+            step("settings") {
+                val page = ObserveConfigurable(project); val c = page.createComponent()!!
+                page.reset(); println("SETTINGS " + c.preferredSize)
+                save(c, 800, c.preferredSize.height, "dark-settings"); page.disposeUIResources()
+            }
+        } finally { m.setGlobalScheme(before); JBColor.setDark(false) }
+    }
+}

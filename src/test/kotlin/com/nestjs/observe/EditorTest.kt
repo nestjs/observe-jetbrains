@@ -13,12 +13,15 @@ import com.intellij.openapi.fileEditor.FileDocumentManager
 import com.intellij.openapi.progress.EmptyProgressIndicator
 import com.intellij.openapi.progress.ProgressManager
 import com.intellij.openapi.util.Disposer
+import com.intellij.openapi.wm.WindowManager
+import com.intellij.openapi.wm.impl.status.TextPanel
 import com.intellij.platform.backend.documentation.impl.computeDocumentationBlocking
 import com.intellij.psi.PsiDocumentManager
 import com.intellij.testFramework.PlatformTestUtil
 import com.intellij.testFramework.TestModeFlags
 import com.intellij.testFramework.fixtures.BasePlatformTestCase
 import com.intellij.util.ui.UIUtil
+import com.nestjs.observe.core.TimeRange
 import com.nestjs.observe.core.beginSignIn
 import com.nestjs.observe.core.finishSignIn
 import com.nestjs.observe.ide.ObserveCodeVision
@@ -28,6 +31,7 @@ import com.nestjs.observe.ide.ObserveProject
 import com.nestjs.observe.ide.ObserveProjectSettings
 import com.nestjs.observe.ide.ObserveSettings
 import com.nestjs.observe.ide.ObserveStatusBar
+import com.nestjs.observe.ide.ObserveStatusBarFactory
 import com.nestjs.observe.ide.Selection
 import com.nestjs.observe.ide.SelectionStore
 import com.nestjs.observe.ide.Session
@@ -42,6 +46,7 @@ import java.net.http.HttpRequest
 import java.net.http.HttpResponse
 import java.util.concurrent.Callable
 import java.util.concurrent.CopyOnWriteArrayList
+import java.util.concurrent.Executors
 import javax.swing.JCheckBox
 import javax.swing.JTextField
 
@@ -54,6 +59,12 @@ class EditorTest : BasePlatformTestCase() {
 
     @Volatile
     private var status = 200
+
+    @Volatile
+    private var detailsTakeMs = 0L
+
+    @Volatile
+    private var projects = "{}"
 
     override fun setUp() {
         super.setUp()
@@ -68,7 +79,8 @@ class EditorTest : BasePlatformTestCase() {
             )
             val answer = when (path) {
                 "/editor/insights" -> INSIGHTS
-                "/editor/method-details" -> DETAILS
+                "/editor/method-details" -> DETAILS.also { Thread.sleep(detailsTakeMs) }
+                "/editor/projects" -> projects
                 "/oauth/register" -> """{"client_id":"client"}"""
                 "/oauth/token" -> """{"access_token":"omcp_new"}"""
                 else -> "{}"
@@ -77,6 +89,8 @@ class EditorTest : BasePlatformTestCase() {
             exchange.responseBody.write(answer)
             exchange.close()
         }
+        // Several at once, as a server does: one slow answer holds up no other.
+        server.executor = Executors.newCachedThreadPool()
         server.start()
         ObserveSettings.get().apiUrl = apiUrl
         project.service<SelectionStore>().selection = Selection("p", "pub", "Shop", "a", "orders-api")
@@ -146,7 +160,10 @@ class EditorTest : BasePlatformTestCase() {
 
     private fun documentation(at: String): String? {
         val offset = myFixture.editor.document.text.indexOf(at)
-        return inBackground {
+        return inBackground { hoverAt(offset) }
+    }
+
+    private fun hoverAt(offset: Int): String? =
             ProgressManager.getInstance().runProcess<String?>(
                 {
                     val target = ReadAction.compute<_, Throwable> {
@@ -157,8 +174,6 @@ class EditorTest : BasePlatformTestCase() {
                 },
                 EmptyProgressIndicator(),
             )
-        }
-    }
 
     fun `test draws a line above each method with data, and none above the others`() {
         openController()
@@ -248,6 +263,94 @@ class EditorTest : BasePlatformTestCase() {
         PlatformTestUtil.waitWithEventsDispatching("still signed in", { Session.get().token == null }, 10)
         assertEmpty(lines())
         assertEquals(1, insightsAsked.size)
+    }
+
+    private fun projectsWith(vararg names: String) =
+        """{"dashboardUrl":"https://dash.example","notIncluded":0,"projects":[{"id":"p1","publicId":"pub1","name":"Shop","applications":[""" +
+            names.joinToString(",") { """{"id":"id-$it","name":"$it","displayName":null}""" } + "]}]}"
+
+    fun `test finds the application by name once Nest code is open, and shows its numbers`() {
+        project.service<SelectionStore>().selection = null
+        projects = projectsWith("orders-api", "billing")
+        myFixture.addFileToProject("src/app.module.ts", "ObserveModule.forRoot({ serviceId: 'orders-api' })")
+        openController()
+        assertEquals(2, linesOnceAsked().size)
+        assertEquals("orders-api", project.service<SelectionStore>().selection?.applicationName)
+        assertEquals("id-orders-api", insightsAsked.single().body!!["applicationId"].asString)
+        assertEquals("https://dash.example", ObserveSettings.get().dashboardUrl)
+        assertEquals(1, asked.count { it.path == "/editor/projects" })
+    }
+
+    fun `test chooses nothing between two it cannot tell apart, and looks once`() {
+        project.service<SelectionStore>().selection = null
+        projects = projectsWith("one", "two")
+        openController()
+        repeat(3) {
+            assertEmpty(lines())
+            settle(200)
+        }
+        assertNull(project.service<SelectionStore>().selection)
+        assertEquals(listOf("/editor/projects"), asked.map { it.path })
+    }
+
+    fun `test a project without Nest asks nothing at all, signed in or not`() {
+        project.service<SelectionStore>().selection = null
+        projects = projectsWith("orders-api")
+        WriteCommandAction.runWriteCommandAction(project) {
+            myFixture.findFileInTempDir("package.json").setBinaryContent("{}".toByteArray())
+        }
+        openController()
+        Session.get().signedIn(apiUrl, "omcp_again")
+        repeat(3) {
+            assertEmpty(lines())
+            settle(200)
+        }
+        assertNull(status())
+        assertEmpty(asked)
+    }
+
+    private fun settle(ms: Long) {
+        val end = System.currentTimeMillis() + ms
+        while (System.currentTimeMillis() < end) {
+            PlatformTestUtil.dispatchAllInvocationEventsInIdeEventQueue()
+            Thread.sleep(10)
+        }
+    }
+
+    fun `test typing does not wait for a hover that waits for the server`() {
+        openController()
+        linesOnceAsked()
+        detailsTakeMs = 1_500
+        val offset = myFixture.editor.document.text.indexOf("findOne")
+        val html = ApplicationManager.getApplication().executeOnPooledThread(Callable { hoverAt(offset) })
+        PlatformTestUtil.waitWithEventsDispatching(
+            "never asked", { asked.any { it.path == "/editor/method-details" } }, 10,
+        )
+        val started = System.nanoTime()
+        WriteCommandAction.runWriteCommandAction(project) { myFixture.editor.document.insertString(0, " ") }
+        val waited = (System.nanoTime() - started) / 1_000_000
+        assertTrue("typing waited $waited ms", waited < 500)
+        assertFalse("the hover was still waiting", html.isDone)
+        PlatformTestUtil.waitForFuture(html, 10_000)
+    }
+
+    fun `test the status bar item redraws itself when something changes`() {
+        openController()
+        linesOnceAsked()
+        val widget = ObserveStatusBarFactory().createWidget(project) as ObserveStatusBar
+        Disposer.register(testRootDisposable, widget)
+        widget.install(WindowManager.getInstance().getStatusBar(project))
+        widget.setEditor(myFixture.editor)
+        widget.updateInTests(true)
+        fun text() = (widget.component as TextPanel).text
+        PlatformTestUtil.waitWithEventsDispatching("never shown", { text() == "Observe · orders-api · 24 h" }, 10)
+        ObserveSettings.get().range = TimeRange.WEEK
+        try {
+            ObserveListener.publish(sessionChanged = false)
+            PlatformTestUtil.waitWithEventsDispatching("not redrawn: ${text()}", { text() == "Observe · orders-api · 7 days" }, 10)
+        } finally {
+            ObserveSettings.get().range = TimeRange.DAY
+        }
     }
 
     private fun status(): String? {
