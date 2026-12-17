@@ -2,6 +2,57 @@
   <id>com.nestjs.observe</id>
   <name>NestJS Observe</name>
   <vendor url="https://observe.nestjs.com">NestJS</vendor>
+  <description><![CDATA[
+    <p>Production numbers above the methods of your NestJS code, from <a href="https://observe.nestjs.com">NestJS Observe</a>.</p>
+    <ul>
+      <li><b>Routes</b> show requests an hour, p95 and server errors.</li>
+      <li><b>Other methods</b> show calls an hour, the average and errors.</li>
+      <li><b>Hover</b> a method's name for p50, recent errors and the slowest query.</li>
+      <li><b>Click</b> a line to open its page in the dashboard.</li>
+    </ul>
+    <p>Your code never leaves your machine. The plugin sends class names and route paths only, and
+    <b>Tools | NestJS Observe | Show What Is Sent for This File</b> shows the exact request.</p>
+    <p>Needs a paid NestJS Observe plan.</p>
+  ]]></description>
+
   <depends>com.intellij.modules.platform</depends>
   <depends>JavaScript</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <postStartupActivity implementation="com.nestjs.observe.ide.ObserveStartup"/>
+    <codeInsight.codeVisionProvider implementation="com.nestjs.observe.ide.ObserveCodeVision"/>
+    <config.codeVisionGroupSettingProvider implementation="com.nestjs.observe.ide.ObserveCodeVisionSettings"/>
+    <lang.documentationProvider language="TypeScript" order="first"
+                                implementationClass="com.nestjs.observe.ide.ObserveDocumentation"/>
+    <statusBarWidgetFactory id="NestJSObserve" implementation="com.nestjs.observe.ide.ObserveStatusBarFactory"
+                            order="before positionWidget"/>
+    <projectConfigurable parentId="tools" id="com.nestjs.observe" displayName="NestJS Observe"
+                         instance="com.nestjs.observe.ide.ObserveConfigurable"/>
+    <notificationGroup id="NestJS Observe" displayType="BALLOON"/>
+  </extensions>
+
+  <actions>
+    <group id="NestJSObserve.Actions" text="NestJS Observe" popup="true">
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+      <action id="NestJSObserve.SignIn" class="com.nestjs.observe.ide.SignInAction"
+              text="Sign In" description="Opens your browser to approve read-only access"/>
+      <action id="NestJSObserve.ChooseApplication" class="com.nestjs.observe.ide.ChooseApplicationAction"
+              text="Choose Project and Application…"/>
+      <group id="NestJSObserve.Range" text="Time Range" popup="true">
+        <action id="NestJSObserve.LastHour" class="com.nestjs.observe.ide.LastHourAction" text="Last 1 Hour"/>
+        <action id="NestJSObserve.LastDay" class="com.nestjs.observe.ide.LastDayAction" text="Last 24 Hours"/>
+        <action id="NestJSObserve.LastWeek" class="com.nestjs.observe.ide.LastWeekAction" text="Last 7 Days"/>
+      </group>
+      <action id="NestJSObserve.ShowNumbers" class="com.nestjs.observe.ide.ShowNumbersAction"
+              text="Show Production Numbers"/>
+      <action id="NestJSObserve.Refresh" class="com.nestjs.observe.ide.RefreshAction" text="Refresh Numbers"/>
+      <separator/>
+      <action id="NestJSObserve.OpenDashboard" class="com.nestjs.observe.ide.OpenDashboardAction" text="Open Dashboard"/>
+      <action id="NestJSObserve.ShowSent" class="com.nestjs.observe.ide.ShowSentAction"
+              text="Show What Is Sent for This File"/>
+      <action id="NestJSObserve.Settings" class="com.nestjs.observe.ide.OpenSettingsAction" text="Settings…"/>
+      <separator/>
+      <action id="NestJSObserve.SignOut" class="com.nestjs.observe.ide.SignOutAction" text="Sign Out"/>
+    </group>
+  </actions>
 </idea-plugin>
